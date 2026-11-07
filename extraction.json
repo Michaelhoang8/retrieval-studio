@@ -1,0 +1,31 @@
+{
+  "app": "retrieval-studio",
+  "mode": "search",
+  "source": "Michaelhoang8/portfolio-lab",
+  "backend_definitions": {
+    "capabilities": [
+      "enrich"
+    ],
+    "ml_apps": [
+      "STOPWORDS",
+      "search",
+      "tokens"
+    ],
+    "validation": [
+      "ConflictError",
+      "NotFoundError",
+      "ValidationError",
+      "integer"
+    ],
+    "json_input": [
+      "decode",
+      "read_exact"
+    ],
+    "db": [
+      "SCHEMA",
+      "connect",
+      "initialize",
+      "rows"
+    ]
+  }
+}

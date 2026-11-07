@@ -1,0 +1,7 @@
+{
+  "path": "/api/ml/search",
+  "body": {
+    "documents": "Database transactions keep writes atomic.\n---\nCSV data contains rows and columns.",
+    "query": "database writes"
+  }
+}

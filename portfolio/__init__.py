@@ -1,0 +1,1 @@
+"""Retrieval Studio: standalone application."""
