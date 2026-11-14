@@ -4,6 +4,8 @@ Rank document passages with TF-IDF or BM25 and inspect term-level score contribu
 
 ![Retrieval Studio preview](docs/app.png)
 
+The search-first layout keeps document editing in a disclosure and presents ranked passages with numbered results and relative score bars. Bars are normalized to the highest returned score within the current query, not probabilities or cross-query comparisons. Results enter with a short stagger that respects reduced-motion preferences.
+
 ## Run
 
 Requires Python 3.11+; no third-party runtime dependencies. Clone this repository and run from its root:

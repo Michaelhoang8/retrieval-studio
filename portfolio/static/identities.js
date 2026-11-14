@@ -84,7 +84,7 @@ window.analysisEmpty = function (mode) {
     headers: ['Review your response policies', 'Paste an HTTP header block to see observed controls and practical next steps.'],
     secrets: ['Review text without exposing findings', 'Scan source text for credential patterns. Reports omit raw credential values.'],
     train: ['Train your first baseline', 'Load labeled numeric data to compare a classifier with a majority-class baseline.'],
-    search: ['Find a passage worth reading', 'Add a document collection and a query to rank matching passages.'],
+    search: ['No search results', 'Load a document collection and run a query.'],
     evaluate: ['Look beyond accuracy', 'Supply labels and prediction scores to explore errors and threshold tradeoffs.'],
     manifest: ['Review before deployment', 'Load a Deployment manifest to inspect selected configuration policies.'],
     pipeline: ['Make the critical path visible', 'Define jobs and dependencies, then simulate their schedule with limited workers.'],
