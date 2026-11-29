@@ -121,6 +121,10 @@ async def main():
             checks.append("dirty input fences exports")
 
             # Controlled response fixtures are isolated from published corpus/evidence.
+            # The preceding comparison deliberately selected BM25; the following
+            # fixtures and expected top result belong to the learned reranker.
+            await page.locator("#algorithm").select_option("reranker")
+            await expect(page.locator("#search-submit")).to_be_enabled()
             original = await context.request.post(
                 base + "/api/study/search",
                 data={"query": "chlorophyll photosynthesis", "algorithm": "reranker"},

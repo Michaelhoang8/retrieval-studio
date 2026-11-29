@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:12:23.144456+00:00",
+  "generated_at": "2026-11-29T21:14:26.266837+00:00",
   "files": [
     {
       "path": ".gitattributes",
@@ -255,9 +255,9 @@
     },
     {
       "path": "evidence/validation.json",
-      "bytes": 2212,
+      "bytes": 2783,
       "encoding": "text normalized to LF",
-      "sha256": "f421ce8aa8ad8bab0360e5171fd87c0f86fa94ea8ce57acb044200667f99108a"
+      "sha256": "6e92cc61d2471001d06444233468fa9dc863d53312426d6c920a144c11890f0f"
     },
     {
       "path": "examples/request.json",
@@ -441,9 +441,9 @@
     },
     {
       "path": "scripts/verify_browser.py",
-      "bytes": 10253,
+      "bytes": 10557,
       "encoding": "text normalized to LF",
-      "sha256": "a90efd1b8f313b955da5859dca3d81bbf3d3a846f3791d7e0323aa2905d43699"
+      "sha256": "63ca974357688a7706205c35634372acef4d682a0fbb1409ecac9148ab1d108a"
     },
     {
       "path": "scripts/verify_browser_exports.py",
