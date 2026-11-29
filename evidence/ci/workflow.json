@@ -1,0 +1,115 @@
+{
+  "retrieved_at": "2026-11-29T21:18:41.691213+00:00",
+  "run_id": 46311057474,
+  "run_url": "https://github.com/Michaelhoang8/retrieval-studio/actions/runs/46311057474",
+  "source_commit": "6f3927d325817d045277a2b2332cc192128aa2d3",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "browser",
+      "job_id": 141497305502,
+      "conclusion": "success"
+    },
+    {
+      "name": "ubuntu-latest / Python 3.12",
+      "job_id": 141497305683,
+      "conclusion": "success"
+    },
+    {
+      "name": "ubuntu-latest / Python 3.13",
+      "job_id": 141497305756,
+      "conclusion": "success"
+    },
+    {
+      "name": "windows-latest / Python 3.13",
+      "job_id": 141497305761,
+      "conclusion": "success"
+    },
+    {
+      "name": "research",
+      "job_id": 141497305770,
+      "conclusion": "success"
+    },
+    {
+      "name": "ubuntu-latest / Python 3.11",
+      "job_id": 141497305990,
+      "conclusion": "success"
+    }
+  ],
+  "browser": {
+    "passed": true,
+    "checks": [
+      "actual corpus search, dark scheme and local fonts",
+      "score decomposition and adjacent publisher context",
+      "actual citation download matches publisher-bound API",
+      "evaluation download, candidate-stage miss and preserved reference across ranking methods",
+      "dirty input fences exports",
+      "untrusted HTML-looking source remains literal text",
+      "late search response cannot overwrite newer query",
+      "390px search/evaluation no horizontal document overflow",
+      "768px search/evaluation no horizontal document overflow",
+      "1440px search/evaluation no horizontal document overflow",
+      "preserved legacy page dark theme"
+    ],
+    "browser_errors": [],
+    "fixture_scope": "HTML and delayed-response cases are controlled browser fixtures, not corpus evidence."
+  },
+  "browser_evaluation_download_matches_frozen_report": true,
+  "artifacts": [
+    {
+      "name": "actual-browser-evidence",
+      "id": 15329682348,
+      "github_reported_zip_sha256": "c05f50654fc701c07568819fcb63e0081544406a92caa43be9f8c14adf2f765d"
+    },
+    {
+      "name": "independent-research-and-reproduction",
+      "id": 15329753510,
+      "github_reported_zip_sha256": "98e5d14caac9544f31fe3909468a6611b503616967f2438e28bdfc98469b3ad6"
+    }
+  ],
+  "recording": {
+    "original": "evidence/ci/browser-run.webm",
+    "mp4": "evidence/ci/browser-run.mp4",
+    "width": 800,
+    "height": 554,
+    "seconds": 2.8,
+    "scope": "Actual fast automated Chromium workflow, including explicitly controlled HTML-looking and delayed-response fixtures. Not a narrated walkthrough or physical device recording. Main CUA screenshots remain genuine-source views.",
+    "transformation": [
+      "ffmpeg",
+      "-i",
+      "browser-run.webm",
+      "-c:v",
+      "libx264",
+      "-crf",
+      "22",
+      "-pix_fmt",
+      "yuv420p",
+      "-movflags",
+      "+faststart",
+      "-an",
+      "browser-run.mp4"
+    ]
+  },
+  "files": [
+    {
+      "path": "evidence/ci/browser-run.mp4",
+      "bytes": 335564,
+      "sha256": "bd42a2cf10c97d919e4623e2f74a51706e7147ba43c8bd3b122410dad2b71cc5"
+    },
+    {
+      "path": "evidence/ci/browser-run.webm",
+      "bytes": 285527,
+      "sha256": "363bf44b146e3522700f7ea89b24e6d7a6ef268c4aa930876a42788bfec3dd11"
+    },
+    {
+      "path": "evidence/ci/independent-reconciliation.json",
+      "bytes": 1756,
+      "sha256": "58d996fc66bc37f2bb63c22c024122f49447186a2d38b487930d8df3e896ff32"
+    },
+    {
+      "path": "evidence/ci/reproduction.json",
+      "bytes": 5143,
+      "sha256": "71504390882f966286a6f4c9c4f13174b158c7e1ecd5dc6e219730cd57ecbd1e"
+    }
+  ]
+}

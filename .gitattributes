@@ -5,3 +5,5 @@
 *.png binary
 corpus/CC-BY-SA-4.0.txt -text -whitespace
 web/fonts/*-OFL.txt -text -whitespace
+*.webm binary
+*.mp4 binary

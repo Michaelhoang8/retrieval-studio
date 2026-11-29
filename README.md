@@ -67,7 +67,7 @@ python scripts/reproduce.py
 
 Retained local checks passed **39 Python tests**, **12 Node tests**, finite-difference gradient checks, and all **960 × 4** independent rankings. The oracle imports no application module and reconstructs exact query selection and all training pairs. Reproduction runs in a disposable copy without replacing retained artifacts. [Runbook](docs/RUNBOOK.md)
 
-CI runs core checks on Linux/Windows, independent research/reproduction on Linux, and actual Chromium workflows with downloads, untrusted-text fixtures, delayed-response races, responsive layouts and a recording. Authored CI checks are not counted as executed before their hosted run.
+[All six hosted jobs passed](https://github.com/Michaelhoang8/retrieval-studio/actions/runs/46311057474) at source commit `6f3927d325817d045277a2b2332cc192128aa2d3`: Linux/Windows core checks, independent Linux reconciliation/reproduction, and actual Chromium downloads, untrusted-text fixtures, delayed-response races and responsive layouts. [Workflow evidence](evidence/ci/workflow.json) · [actual automated recording (MP4, 2.8 seconds)](evidence/ci/browser-run.mp4). The rapid CI recording includes documented controlled fixtures; the nine CUA screenshots above show the actual source workflow.
 
 ## Job grounding and provenance
 

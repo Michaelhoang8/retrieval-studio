@@ -41,17 +41,18 @@
     }
   ],
   "browser": "Parent CUA passed actual desktop/mobile source inspection, evaluation, dirty-input exports and legacy success/error workflows. Nine current viewport JPEGs; three actual downloads independently reconciled. See browser-review.json.",
-  "hosted_ci": "First run46310845473: browser reached delayed-search scenario but its harness incorrectly retained BM25 while asserting the reranker top result. Test now explicitly selects reranker before controlled fixtures. No app/model change; hosted rerun pending.",
+  "hosted_ci": "All 6 jobs passed in run 46311057474 at source 6f3927d325817d045277a2b2332cc192128aa2d3; actual browser and independent Linux reproduction artifacts retained under evidence/ci.",
   "independent_review": "evidence/independent-review.json",
   "post_utf8_refresh": "Explicit UTF-8 reads changed source binding only. Full training, independent oracle and disposable reproduction reran; coefficients and all rankings match exactly. Node/syntax passed after final UI encoding and absent-candidate-label fixes.",
   "live_report_matches_frozen_artifact": true,
   "async_host_regressions": "Four Node VM tests execute actual UI handlers with deferred-response DOM/fetch doubles. They are host boundary tests, not browser automation; browser race test remains authored for CI.",
   "browser_export_verification": "evidence/browser-export-verification.json",
-  "finalized_at": "2026-11-29T21:11:39.284207+00:00",
+  "finalized_at": "2026-11-29T21:18:41.692091+00:00",
   "ci_followup": {
     "run": "https://github.com/Michaelhoang8/retrieval-studio/actions/runs/46310845473",
     "failed_step": "browser / scripts/verify_browser.py line176",
     "observed": "Expected Chloroplast; actual Green under deliberately selected BM25",
-    "resolution": "Select reranker explicitly before reranker fixtures and late-response assertion; preserve strict assertion."
+    "resolution": "Select reranker explicitly before reranker fixtures and late-response assertion; preserve strict assertion.",
+    "subsequent_success": "https://github.com/Michaelhoang8/retrieval-studio/actions/runs/46311057474"
   }
 }

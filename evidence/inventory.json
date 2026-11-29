@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T21:14:26.266837+00:00",
+  "generated_at": "2026-11-29T21:19:00.038818+00:00",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 150,
+      "bytes": 177,
       "encoding": "text normalized to LF",
-      "sha256": "6f89c2b95d0e17298459683addc1a35188a6144aa067ec9ba97a49156bdce937"
+      "sha256": "0c6f316e83d36c39cc6360b581cc602a45c1ea2cb331f6d1068e8bfa048e1a0e"
     },
     {
       "path": ".github/workflows/test.yml",
@@ -224,6 +224,36 @@
       "sha256": "6f357d12a385e65f9aca008d4f28cab568f88a9cd8e24045db075d6c8ad64481"
     },
     {
+      "path": "evidence/ci/browser-run.mp4",
+      "bytes": 335564,
+      "encoding": "original bytes",
+      "sha256": "bd42a2cf10c97d919e4623e2f74a51706e7147ba43c8bd3b122410dad2b71cc5"
+    },
+    {
+      "path": "evidence/ci/browser-run.webm",
+      "bytes": 285527,
+      "encoding": "original bytes",
+      "sha256": "363bf44b146e3522700f7ea89b24e6d7a6ef268c4aa930876a42788bfec3dd11"
+    },
+    {
+      "path": "evidence/ci/independent-reconciliation.json",
+      "bytes": 1756,
+      "encoding": "text normalized to LF",
+      "sha256": "58d996fc66bc37f2bb63c22c024122f49447186a2d38b487930d8df3e896ff32"
+    },
+    {
+      "path": "evidence/ci/reproduction.json",
+      "bytes": 5143,
+      "encoding": "text normalized to LF",
+      "sha256": "71504390882f966286a6f4c9c4f13174b158c7e1ecd5dc6e219730cd57ecbd1e"
+    },
+    {
+      "path": "evidence/ci/workflow.json",
+      "bytes": 3627,
+      "encoding": "text normalized to LF",
+      "sha256": "0cca0288920a115efedd08a95a144b81cc1e47586938cf3883c69ef8b6acf07b"
+    },
+    {
       "path": "evidence/independent-reconciliation.json",
       "bytes": 1756,
       "encoding": "text normalized to LF",
@@ -237,9 +267,9 @@
     },
     {
       "path": "evidence/README.md",
-      "bytes": 1194,
+      "bytes": 1585,
       "encoding": "text normalized to LF",
-      "sha256": "81958f338809d9f572b64fba6525d4019b834e12933af846808b81f7e59aaba7"
+      "sha256": "0371190681c60302cb6804c4a00a934d0538694654c628ba3c719571451bc22c"
     },
     {
       "path": "evidence/reproduction.json",
@@ -255,9 +285,9 @@
     },
     {
       "path": "evidence/validation.json",
-      "bytes": 2783,
+      "bytes": 2811,
       "encoding": "text normalized to LF",
-      "sha256": "6e92cc61d2471001d06444233468fa9dc863d53312426d6c920a144c11890f0f"
+      "sha256": "8a212d6389beacb38a80f3d1547b2854dc09e66ef82e8161c6eb277fa3d4bc04"
     },
     {
       "path": "examples/request.json",
@@ -393,9 +423,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 6384,
+      "bytes": 6698,
       "encoding": "text normalized to LF",
-      "sha256": "54f5c96896347b9c3e14711229f27658b72000cf48dd3069ef946bfe8e885a33"
+      "sha256": "80b75c5aa8e21b96375fb1d77c506714fde8169b23934e867448dbcd74d37e5c"
     },
     {
       "path": "requirements-study.txt",

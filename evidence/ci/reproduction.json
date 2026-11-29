@@ -1,0 +1,163 @@
+{
+  "checked_at": "2026-11-29T21:16:38.842640+00:00",
+  "passed": true,
+  "method": "Disposable full source/corpus rebuild. Exact logical corpus, selected lambda, default, identities and rankings; numeric model components bounded at 1e-7. Timings excluded.",
+  "checks": [
+    {
+      "name": "passages exact logical bytes",
+      "passed": true
+    },
+    {
+      "name": "queries exact logical bytes",
+      "passed": true
+    },
+    {
+      "name": "frozen default and provenance",
+      "passed": true
+    },
+    {
+      "name": "reranker mean",
+      "maximum_absolute_delta": 0.0,
+      "bound": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "reranker scale",
+      "maximum_absolute_delta": 0.0,
+      "bound": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "reranker weights",
+      "maximum_absolute_delta": 2.7755575615628914e-17,
+      "bound": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "reranker selected regularization",
+      "passed": true
+    },
+    {
+      "name": "without_position mean",
+      "maximum_absolute_delta": 0.0,
+      "bound": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "without_position scale",
+      "maximum_absolute_delta": 0.0,
+      "bound": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "without_position weights",
+      "maximum_absolute_delta": 2.7755575615628914e-17,
+      "bound": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "without_position selected regularization",
+      "passed": true
+    },
+    {
+      "name": "all held-out identities rankings and metrics",
+      "changed_ids": [],
+      "passed": true
+    }
+  ],
+  "candidate_evaluation": {
+    "schema": "retrieval-studio/evaluation-v1",
+    "measured_at": "2026-11-29T21:16:37.372166+00:00",
+    "model_canonical_sha256": "5effb367c49b7d99bea941a837df2d989754e2b20e051c9788de66108e345c1e",
+    "corpus_manifest_sha256": "a00f795acc7d6af26e3bb05598ed157dbde158a051bcfd5f95da58064fc4a262",
+    "heldout_queries": 960,
+    "heldout_articles": 48,
+    "candidate_count": 40,
+    "default_selected_on_tuning": "reranker",
+    "metrics": {
+      "bm25": {
+        "hit1": 0.7072916666666667,
+        "hit5": 0.8760416666666667,
+        "hit10": 0.9177083333333333,
+        "mrr10": 0.7814595734126984,
+        "ndcg10": 0.8145829368069974,
+        "candidate_hit": 0.9552083333333333
+      },
+      "tfidf": {
+        "hit1": 0.61875,
+        "hit5": 0.8291666666666667,
+        "hit10": 0.8854166666666666,
+        "mrr10": 0.7099177414021164,
+        "ndcg10": 0.7525220135480841,
+        "candidate_hit": 0.946875
+      },
+      "reranker": {
+        "hit1": 0.7489583333333333,
+        "hit5": 0.8885416666666667,
+        "hit10": 0.9229166666666667,
+        "mrr10": 0.810770916005291,
+        "ndcg10": 0.8381132918545212,
+        "candidate_hit": 0.9552083333333333
+      },
+      "without_position": {
+        "hit1": 0.7364583333333333,
+        "hit5": 0.890625,
+        "hit10": 0.921875,
+        "mrr10": 0.8025818452380952,
+        "ndcg10": 0.8317184153586968,
+        "candidate_hit": 0.9552083333333333
+      }
+    },
+    "paired_cluster_intervals": [
+      {
+        "metric": "paired MRR@10 difference",
+        "method": "reranker",
+        "baseline": "bm25",
+        "estimate": 0.02931134259259259,
+        "percentile95": [
+          0.01666492022156085,
+          0.043280877976190464
+        ],
+        "article_clusters": 48,
+        "resamples": 2000,
+        "seed": 20261129,
+        "scope": "Conditional on fixed trained models, selected queries and known-parent labels; not training or population uncertainty."
+      },
+      {
+        "metric": "paired MRR@10 difference",
+        "method": "without_position",
+        "baseline": "bm25",
+        "estimate": 0.02112227182539683,
+        "percentile95": [
+          0.009739417989417989,
+          0.0320274677579365
+        ],
+        "article_clusters": 48,
+        "resamples": 2000,
+        "seed": 20261129,
+        "scope": "Conditional on fixed trained models, selected queries and known-parent labels; not training or population uncertainty."
+      }
+    ],
+    "cases": {
+      "file": "artifacts/heldout.jsonl.gz",
+      "rows": 960,
+      "logical_sha256": "4c2ac5790acf21f5ce6dc6655d52dd84139d394e17107088abf4c587bfb7261a",
+      "gzip_sha256": "f4989248075d33cc8145e912643c9b28d27f573237abdcd62c72e2d0204dd626"
+    },
+    "vocabulary": 83375,
+    "passages": 20963,
+    "environment": {
+      "python": "3.13.18 (main, Oct 26 2026, 14:20:56) [GCC 13.3.0]",
+      "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+      "numpy": "2.3.5"
+    },
+    "build_train_evaluate_seconds": 39.510255481,
+    "limits": [
+      "Adapted known-parent retrieval task, not official SQuAD answer EM/F1.",
+      "Other returned passages are unjudged, not automatically irrelevant.",
+      "No neural embedding, generated answer, online A/B test or production latency claim.",
+      "Per-query timing includes both baselines, all rerankers and evaluation bookkeeping on a warm local index."
+    ]
+  },
+  "baseline_model_sha256": "ea201c31981aab72d1b5bc95dcd2b1d7ac5c6a0b6cbb31fa108cc9319cb13476"
+}
