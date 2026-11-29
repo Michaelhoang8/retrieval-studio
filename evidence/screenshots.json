@@ -1,0 +1,105 @@
+{
+  "method": "Actual parent CUA browser screenshots; emitted original JPEG bytes.",
+  "observations": "evidence/browser-review.json",
+  "captures": [
+    {
+      "path": "docs/screenshots/search.jpg",
+      "dimensions": [
+        1265,
+        712
+      ],
+      "bytes": 81858,
+      "sha256": "505ac7beada787acb8613b3ae72c918051a02553d7ad2c3be690cc398a6feb76",
+      "description": "Actual running search and exact publisher paragraph reader.",
+      "edited": false
+    },
+    {
+      "path": "docs/screenshots/explanation.jpg",
+      "dimensions": [
+        1265,
+        712
+      ],
+      "bytes": 95381,
+      "sha256": "a35c730cac708894794851a924bf5192640f699e736a4c4277b7d94dadde8abf",
+      "description": "Actual selected result with fitted feature score contributions.",
+      "edited": false
+    },
+    {
+      "path": "docs/screenshots/context.jpg",
+      "dimensions": [
+        1265,
+        712
+      ],
+      "bytes": 116437,
+      "sha256": "d8523e0fe1cbfcf158a19de13bc05c58037a614f7c22b07e2ee616686120d400",
+      "description": "Actual adjacent paragraphs from the same pinned publisher article.",
+      "edited": false
+    },
+    {
+      "path": "docs/screenshots/evaluation.jpg",
+      "dimensions": [
+        1265,
+        712
+      ],
+      "bytes": 69862,
+      "sha256": "17254dcbe630314ceee1b9ba742c5c26a160e6bbf629d043688bbc78252b7703",
+      "description": "Actual retained held-out metrics, interval and question ledger.",
+      "edited": false
+    },
+    {
+      "path": "docs/screenshots/candidate-miss.jpg",
+      "dimensions": [
+        1265,
+        712
+      ],
+      "bytes": 110030,
+      "sha256": "d8c7affdacbce1e8a267d482892502920b1105eee97978e066859435c39e9af1",
+      "description": "Actual candidate retrieval miss and publisher reference inspection.",
+      "edited": false
+    },
+    {
+      "path": "docs/screenshots/mobile.jpg",
+      "dimensions": [
+        375,
+        812
+      ],
+      "bytes": 30780,
+      "sha256": "cbe89d8a969eac933e81f3d56494db48dcbbc0a1f9aa7c9c41883f9af19d144a",
+      "description": "Actual mobile-sized browser viewport; not a physical device test.",
+      "edited": false
+    },
+    {
+      "path": "docs/screenshots/mobile-reader.jpg",
+      "dimensions": [
+        375,
+        812
+      ],
+      "bytes": 43012,
+      "sha256": "7f07d417442e400695e9e2686a0f36a33694dce371e8d82395087e6b60cb8f29",
+      "description": "Actual mobile source reading view with exact publisher text and citation.",
+      "edited": false
+    },
+    {
+      "path": "docs/screenshots/legacy.jpg",
+      "dimensions": [
+        1265,
+        712
+      ],
+      "bytes": 49184,
+      "sha256": "7631f9481b3a5c64cec8dfbfa73c5f0dbad1a8693cd65753daa00c1b26bd5d97",
+      "description": "Actual preserved small-document search workflow with dark theme and local fonts.",
+      "edited": false
+    },
+    {
+      "path": "docs/screenshots/legacy-error.jpg",
+      "dimensions": [
+        1265,
+        712
+      ],
+      "bytes": 37293,
+      "sha256": "2b81be6c60c71213aa6e20a91a11eb5282f85745c55c3ed2f2ee9af4eb6113a3",
+      "description": "Actual rejected empty legacy collection, with readable dark error state.",
+      "edited": false
+    }
+  ]
+}

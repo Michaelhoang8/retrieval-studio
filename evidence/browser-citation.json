@@ -1,0 +1,14 @@
+{
+  "dataset": "SQuAD 1.1",
+  "id": "b938cba2c27e0a54f2dab991",
+  "title": "Chloroplast",
+  "source": "dev-v1.1.json",
+  "source_sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+  "article_ordinal": 39,
+  "paragraph_ordinal": 0,
+  "text_sha256": "f1e408e2a397ac6df80e2747f91077cde0f7e3e409558fa1ab2426b316df0232",
+  "article_url": "https://en.wikipedia.org/wiki/Chloroplast",
+  "license": "CC BY-SA 4.0",
+  "note": "Exact dataset snapshot; current Wikipedia page may differ.",
+  "text": "Chloroplasts' main role is to conduct photosynthesis, where the photosynthetic pigment chlorophyll captures the energy from sunlight and converts it and stores it in the energy-storage molecules ATP and NADPH while freeing oxygen from water. They then use the ATP and NADPH to make organic molecules from carbon dioxide in a process known as the Calvin cycle. Chloroplasts carry out a number of other functions, including fatty acid synthesis, much amino acid synthesis, and the immune response in plants. The number of chloroplasts per cell varies from 1 in algae up to 100 in plants like Arabidopsis and wheat."
+}

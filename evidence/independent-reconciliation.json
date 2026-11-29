@@ -1,0 +1,36 @@
+{
+  "verified_at": "2026-11-29T21:04:19.976441+00:00",
+  "passed": true,
+  "independence": "No application imports; publisher-source reconstruction and independent SciPy CSR scores for every document/query, separate positional feature scanning and NumPy model multiplication.",
+  "publisher_passages_verified": 20963,
+  "selected_query_answer_spans_verified": 5852,
+  "exact_selection_reconstructed": true,
+  "train_only_scaling_and_objective": {
+    "reranker": {
+      "objective": 0.4882757355090378,
+      "maximum_gradient": 4.8545399644606135e-09
+    },
+    "without_position": {
+      "objective": 0.5155151890299136,
+      "maximum_gradient": 2.8319165457091344e-08
+    }
+  },
+  "training_pairs_reconstructed": 20294,
+  "article_cluster_intervals_reconciled": 2,
+  "heldout_queries": 960,
+  "ranking_methods": 4,
+  "full_corpus_candidates_per_query": 20963,
+  "largest_feature_error": 4.440892098500626e-16,
+  "largest_aggregate_metric_error": 0.0,
+  "limits": "Known-parent labels remain incomplete relevance judgments; this verifies implementation/evidence, not domain usefulness or official SQuAD answer accuracy.",
+  "source_sha256": {
+    "train-v1.1.json": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+    "dev-v1.1.json": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9"
+  },
+  "artifact_sha256": {
+    "corpus/manifest.json": "a00f795acc7d6af26e3bb05598ed157dbde158a051bcfd5f95da58064fc4a262",
+    "artifacts/ranker.json": "ea201c31981aab72d1b5bc95dcd2b1d7ac5c6a0b6cbb31fa108cc9319cb13476",
+    "artifacts/evaluation.json": "d44a84f5d6886cb3ed4bf0153332f7d66250d174027cb2bee77550c8bc55606b",
+    "artifacts/heldout.jsonl.gz": "99b02c5aa4b52264bae81ff4b4f343d1c28e897329b9d9c61c7af0af9eaf13a5"
+  }
+}

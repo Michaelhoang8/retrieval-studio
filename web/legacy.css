@@ -1,0 +1,47 @@
+:root {
+  color-scheme: dark;
+}
+body[data-app="search"] {
+  --bg: #19191c;
+  --paper: #19191c;
+  --surface: #222228;
+  --field: #17171b;
+  --ink: #eeede7;
+  --muted: #aaa9a5;
+  --blue: #d2e887;
+  --line: #45454d;
+  color-scheme: dark;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+body[data-app="search"] * {
+  font-family: "IBM Plex Sans", sans-serif !important;
+}
+body[data-app="search"] #query,
+body[data-app="search"] .collection-editor textarea {
+  background: #202026;
+  color: var(--ink);
+  border-color: var(--line);
+}
+body[data-app="search"] .result-card p {
+  color: #c6c5bb;
+}
+body[data-app="search"] .tag {
+  background: #353b29;
+  color: #deefaa;
+}
+body[data-app="search"] .score-track {
+  background: #393b32;
+}
+body[data-app="search"] .rank-number {
+  color: #b8c294;
+}
+body[data-app="search"] .primary {
+  color: #202515;
+  font-size: 14px;
+}
+body[data-app="search"] #notice.error {
+  background: #38262c;
+  color: #f4c4cd !important;
+  border-left-color: #da94a3;
+  font-size: 14px;
+}

@@ -1,0 +1,623 @@
+{
+  "generated_at": "2026-11-29T21:12:23.144456+00:00",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 150,
+      "encoding": "text normalized to LF",
+      "sha256": "6f89c2b95d0e17298459683addc1a35188a6144aa067ec9ba97a49156bdce937"
+    },
+    {
+      "path": ".github/workflows/test.yml",
+      "bytes": 1958,
+      "encoding": "text normalized to LF",
+      "sha256": "d587ac701e598a63e584ac4e93ff6fd151ea44fb6aa1ab347a81173133858a95"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 83,
+      "encoding": "text normalized to LF",
+      "sha256": "4d947b7a02d387cfbb3eba599185e4b9f072421bb9e4784de8ddd02870a942d3"
+    },
+    {
+      "path": "artifacts/evaluation.json",
+      "bytes": 3227,
+      "encoding": "text normalized to LF",
+      "sha256": "d44a84f5d6886cb3ed4bf0153332f7d66250d174027cb2bee77550c8bc55606b"
+    },
+    {
+      "path": "artifacts/heldout.jsonl.gz",
+      "bytes": 2345223,
+      "encoding": "original bytes",
+      "sha256": "99b02c5aa4b52264bae81ff4b4f343d1c28e897329b9d9c61c7af0af9eaf13a5"
+    },
+    {
+      "path": "artifacts/ranker.json",
+      "bytes": 8144,
+      "encoding": "text normalized to LF",
+      "sha256": "ea201c31981aab72d1b5bc95dcd2b1d7ac5c6a0b6cbb31fa108cc9319cb13476"
+    },
+    {
+      "path": "check_js.py",
+      "bytes": 192,
+      "encoding": "text normalized to LF",
+      "sha256": "54729037eb909d612e94e37fe8ac74fd99712bdcc36a420482b5143151fcc146"
+    },
+    {
+      "path": "corpus/CC-BY-SA-4.0.txt",
+      "bytes": 20138,
+      "encoding": "original bytes",
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    },
+    {
+      "path": "corpus/manifest.json",
+      "bytes": 1892,
+      "encoding": "text normalized to LF",
+      "sha256": "a00f795acc7d6af26e3bb05598ed157dbde158a051bcfd5f95da58064fc4a262"
+    },
+    {
+      "path": "corpus/passages.jsonl.gz",
+      "bytes": 8322463,
+      "encoding": "original bytes",
+      "sha256": "8a7ae3510c28666971935f305bf5548c06e31cf4730f28f1d83ab0f29adba735"
+    },
+    {
+      "path": "corpus/queries.jsonl.gz",
+      "bytes": 650426,
+      "encoding": "original bytes",
+      "sha256": "739ce1cf17a96211c08f88d20cd1af5fa0889304dcd90b89516e99de1e18502d"
+    },
+    {
+      "path": "corpus/source/dev-v1.1.json.gz",
+      "bytes": 1034481,
+      "encoding": "original bytes",
+      "sha256": "190edcf74d6288c39acddee74637bdaefbab1ea8b459330c7ed5e1db03525916"
+    },
+    {
+      "path": "corpus/source/license.json",
+      "bytes": 409,
+      "encoding": "text normalized to LF",
+      "sha256": "61fc1b42614371980c1b6bbc603f6f9ba2466fae11ab819b9a92c1fc4a91a2bf"
+    },
+    {
+      "path": "corpus/source/sources.json",
+      "bytes": 848,
+      "encoding": "text normalized to LF",
+      "sha256": "75c60ef96e0da3d2b0d7a21f409a54f2483bfdbbc58add513b855491a46da5a2"
+    },
+    {
+      "path": "corpus/source/train-v1.1.json.gz",
+      "bytes": 7965407,
+      "encoding": "original bytes",
+      "sha256": "a2a8d974a00c42e5db7b7b1f7a6aa16ea75b6f344f59dd94bad70ca205c0d9ab"
+    },
+    {
+      "path": "docs/app.png",
+      "bytes": 103130,
+      "encoding": "original bytes",
+      "sha256": "595ce6d018a04a0c4d80ac93bdb357d7a4b93d1f1cbad63d758fd49bacbafac0"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 2861,
+      "encoding": "text normalized to LF",
+      "sha256": "7ade739abcb8c4ad7115dafffb8fb83ed9ae51bd0cfa409879f9a0fcdfc56cff"
+    },
+    {
+      "path": "docs/INTERVIEW.md",
+      "bytes": 2335,
+      "encoding": "text normalized to LF",
+      "sha256": "1b7c39996270a91abd68f1212d628a9a8fbb103e7d94f0aa87dc823add248d74"
+    },
+    {
+      "path": "docs/job-source.json",
+      "bytes": 2162,
+      "encoding": "text normalized to LF",
+      "sha256": "8f932ee092656ccd9cb57a61fa08b276ad7b87d9a58f0dabdf87901e1dafe891"
+    },
+    {
+      "path": "docs/LEGACY.md",
+      "bytes": 2564,
+      "encoding": "text normalized to LF",
+      "sha256": "064a77a47cbb0296d7d7a45bdede501c8c42dc8c5c085d1a11e1eb1dabc02c83"
+    },
+    {
+      "path": "docs/METHOD.md",
+      "bytes": 4264,
+      "encoding": "text normalized to LF",
+      "sha256": "c33991c7a1807b01ec2c563a4db662a31a037b35ad67f9fd9b6d372f42373858"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "bytes": 2700,
+      "encoding": "text normalized to LF",
+      "sha256": "4836baccfde918be099c430780aa4ae3c971fadaa54163f59086da4a0b60854b"
+    },
+    {
+      "path": "docs/RUNBOOK.md",
+      "bytes": 2423,
+      "encoding": "text normalized to LF",
+      "sha256": "584aad175645b1fcd4e24544b3a077a83ece811d420718d99b427b595809f9b5"
+    },
+    {
+      "path": "docs/screenshots/candidate-miss.jpg",
+      "bytes": 110030,
+      "encoding": "original bytes",
+      "sha256": "d8c7affdacbce1e8a267d482892502920b1105eee97978e066859435c39e9af1"
+    },
+    {
+      "path": "docs/screenshots/context.jpg",
+      "bytes": 116437,
+      "encoding": "original bytes",
+      "sha256": "d8523e0fe1cbfcf158a19de13bc05c58037a614f7c22b07e2ee616686120d400"
+    },
+    {
+      "path": "docs/screenshots/evaluation.jpg",
+      "bytes": 69862,
+      "encoding": "original bytes",
+      "sha256": "17254dcbe630314ceee1b9ba742c5c26a160e6bbf629d043688bbc78252b7703"
+    },
+    {
+      "path": "docs/screenshots/explanation.jpg",
+      "bytes": 95381,
+      "encoding": "original bytes",
+      "sha256": "a35c730cac708894794851a924bf5192640f699e736a4c4277b7d94dadde8abf"
+    },
+    {
+      "path": "docs/screenshots/legacy-error.jpg",
+      "bytes": 37293,
+      "encoding": "original bytes",
+      "sha256": "2b81be6c60c71213aa6e20a91a11eb5282f85745c55c3ed2f2ee9af4eb6113a3"
+    },
+    {
+      "path": "docs/screenshots/legacy.jpg",
+      "bytes": 49184,
+      "encoding": "original bytes",
+      "sha256": "7631f9481b3a5c64cec8dfbfa73c5f0dbad1a8693cd65753daa00c1b26bd5d97"
+    },
+    {
+      "path": "docs/screenshots/mobile-reader.jpg",
+      "bytes": 43012,
+      "encoding": "original bytes",
+      "sha256": "7f07d417442e400695e9e2686a0f36a33694dce371e8d82395087e6b60cb8f29"
+    },
+    {
+      "path": "docs/screenshots/mobile.jpg",
+      "bytes": 30780,
+      "encoding": "original bytes",
+      "sha256": "cbe89d8a969eac933e81f3d56494db48dcbbc0a1f9aa7c9c41883f9af19d144a"
+    },
+    {
+      "path": "docs/screenshots/search.jpg",
+      "bytes": 81858,
+      "encoding": "original bytes",
+      "sha256": "505ac7beada787acb8613b3ae72c918051a02553d7ad2c3be690cc398a6feb76"
+    },
+    {
+      "path": "evidence/browser-citation.json",
+      "bytes": 1132,
+      "encoding": "text normalized to LF",
+      "sha256": "9a9345c97eee827ed44733cb695b942662d313e2c4392db745d505a47a454943"
+    },
+    {
+      "path": "evidence/browser-evaluation.json",
+      "bytes": 2768,
+      "encoding": "text normalized to LF",
+      "sha256": "9432aa2965ef9e50ad2a18adab037361b040167d1696a5a0e392af9a6efc3897"
+    },
+    {
+      "path": "evidence/browser-export-verification.json",
+      "bytes": 1237,
+      "encoding": "text normalized to LF",
+      "sha256": "72b64a5a014d22eec75f570397110b7f802a877252a5f2a26e84ee40beee1cf8"
+    },
+    {
+      "path": "evidence/browser-results.json",
+      "bytes": 31063,
+      "encoding": "text normalized to LF",
+      "sha256": "cf385949e6887c9a44bd0246d8cf4095adec661e9d1cbd8c6aa87568b9b86962"
+    },
+    {
+      "path": "evidence/browser-review.json",
+      "bytes": 2878,
+      "encoding": "text normalized to LF",
+      "sha256": "6f357d12a385e65f9aca008d4f28cab568f88a9cd8e24045db075d6c8ad64481"
+    },
+    {
+      "path": "evidence/independent-reconciliation.json",
+      "bytes": 1756,
+      "encoding": "text normalized to LF",
+      "sha256": "dce53c0be2015b4c576fa1166c4babcd65a27594e8881f984382200478ec8b1f"
+    },
+    {
+      "path": "evidence/independent-review.json",
+      "bytes": 6010,
+      "encoding": "text normalized to LF",
+      "sha256": "ae94682cb39b9bf6fb91d7f197adb9429fc973c189b2478a0c675fce1802e8c3"
+    },
+    {
+      "path": "evidence/README.md",
+      "bytes": 1194,
+      "encoding": "text normalized to LF",
+      "sha256": "81958f338809d9f572b64fba6525d4019b834e12933af846808b81f7e59aaba7"
+    },
+    {
+      "path": "evidence/reproduction.json",
+      "bytes": 5125,
+      "encoding": "text normalized to LF",
+      "sha256": "149dc849c3de65f65ce0cbc2ce3b2cd810ba056b11340b75bfdb67a4ac802d62"
+    },
+    {
+      "path": "evidence/screenshots.json",
+      "bytes": 3207,
+      "encoding": "text normalized to LF",
+      "sha256": "cfa78f21a62100a9c8dbca870df3e35d1b17cdeaa0d0e1b47ae3aed4492e634a"
+    },
+    {
+      "path": "evidence/validation.json",
+      "bytes": 2212,
+      "encoding": "text normalized to LF",
+      "sha256": "f421ce8aa8ad8bab0360e5171fd87c0f86fa94ea8ce57acb044200667f99108a"
+    },
+    {
+      "path": "examples/request.json",
+      "bytes": 183,
+      "encoding": "text normalized to LF",
+      "sha256": "23dab65a52b31ea466963b2b10c574addeebe7e1a0086bbb199405dc5aeccf3b"
+    },
+    {
+      "path": "extraction.json",
+      "bytes": 505,
+      "encoding": "text normalized to LF",
+      "sha256": "90063ae52340a8e2db52ea78d7542737d1f71102a6c96371b3e8f6fbcef0bd72"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1286,
+      "encoding": "text normalized to LF",
+      "sha256": "babf23ec08475c110bf52fa69beec4154d5c756f9e1abf51ef527e6cbff64220"
+    },
+    {
+      "path": "portfolio/__init__.py",
+      "bytes": 48,
+      "encoding": "text normalized to LF",
+      "sha256": "291d3dfdf0fb209b6e3ab54375323f3c83e80e90c7b49ea85ac27488ccfe5db4"
+    },
+    {
+      "path": "portfolio/capabilities.py",
+      "bytes": 243,
+      "encoding": "text normalized to LF",
+      "sha256": "a79c4fb8aa9224bb8a573ca2219235d75e685b816fbd6dec13c36b1ed681eafa"
+    },
+    {
+      "path": "portfolio/db.py",
+      "bytes": 503,
+      "encoding": "text normalized to LF",
+      "sha256": "38490e127a7d610e32be3949ea44077a38721588650458b9b6d8ec84fdcd2994"
+    },
+    {
+      "path": "portfolio/json_input.py",
+      "bytes": 2544,
+      "encoding": "text normalized to LF",
+      "sha256": "112e77f64bfd9175b4ef55cbc5eb07e690978c872bf7281a38509632adc4f551"
+    },
+    {
+      "path": "portfolio/ml_apps.py",
+      "bytes": 3966,
+      "encoding": "text normalized to LF",
+      "sha256": "ddb3c270d1150387600cf77c92dc2f13dadc6f7688e3aa503d85dff82acada66"
+    },
+    {
+      "path": "portfolio/server.py",
+      "bytes": 12676,
+      "encoding": "text normalized to LF",
+      "sha256": "fb3daf1d985ac05e22816161630e1aa43744d1e1584fe438c4dda4029ccc2eeb"
+    },
+    {
+      "path": "portfolio/static/capabilities.js",
+      "bytes": 16057,
+      "encoding": "text normalized to LF",
+      "sha256": "5eb6e02834af7b209add95a942c03dd0d146f6f0eef1d77083effa991dcf910f"
+    },
+    {
+      "path": "portfolio/static/csv_columns.js",
+      "bytes": 2371,
+      "encoding": "text normalized to LF",
+      "sha256": "d167a921ea204fd5cc5bc3ca747e2f40b97f9406eddd7ee46e74196eb793255c"
+    },
+    {
+      "path": "portfolio/static/data.css",
+      "bytes": 4793,
+      "encoding": "text normalized to LF",
+      "sha256": "9c74cec8de046e86dca71b7cbc6be51d0c043866210bf739b9b9dededb18310d"
+    },
+    {
+      "path": "portfolio/static/identities.css",
+      "bytes": 30799,
+      "encoding": "text normalized to LF",
+      "sha256": "68c9dbd9082d42628e6deb2cea68efdab5f5f1c9ee440f63060a1ae65b4ee72f"
+    },
+    {
+      "path": "portfolio/static/identities.js",
+      "bytes": 9509,
+      "encoding": "text normalized to LF",
+      "sha256": "1aa04b75d208bd79076371989c8d0ca53c0a329018c35f3392c2a74eef8389ac"
+    },
+    {
+      "path": "portfolio/static/index.html",
+      "bytes": 4048,
+      "encoding": "text normalized to LF",
+      "sha256": "af84b2dfb2f9246d31357ab4b8c6f40844b54bc3cad04843edae7c75009b30e0"
+    },
+    {
+      "path": "portfolio/static/legacy.html",
+      "bytes": 4143,
+      "encoding": "text normalized to LF",
+      "sha256": "78550aba86f7e06808875a545fc3be9d49348e1694186b6b37a9638c1eaca2f7"
+    },
+    {
+      "path": "portfolio/static/ml.css",
+      "bytes": 1285,
+      "encoding": "text normalized to LF",
+      "sha256": "20deab8e6f680891ec9f79a9c40227df6f4948c8dbe79c32ca532938c67be675"
+    },
+    {
+      "path": "portfolio/static/ml.js",
+      "bytes": 12109,
+      "encoding": "text normalized to LF",
+      "sha256": "3b352e9c3f3aba53048ee4f5d55482b6cde24e4f61d63124b91bfdaf1819c868"
+    },
+    {
+      "path": "portfolio/static/observatory.css",
+      "bytes": 16337,
+      "encoding": "text normalized to LF",
+      "sha256": "64939ba41a9cf59b185271b6a28d8b2cc3a878d314ec35b4ce9bea06870014b2"
+    },
+    {
+      "path": "portfolio/static/observatory.js",
+      "bytes": 6085,
+      "encoding": "text normalized to LF",
+      "sha256": "cd6a48309fffb2f0f3052c21549a0c5f14ec530fbd597d9b5809b25db83f874c"
+    },
+    {
+      "path": "portfolio/static/text_file.js",
+      "bytes": 925,
+      "encoding": "text normalized to LF",
+      "sha256": "9410bb1e497cf31d13ae51a8827d8d9c4a9fa81254b09e09d8d5977de417c74a"
+    },
+    {
+      "path": "portfolio/validation.py",
+      "bytes": 383,
+      "encoding": "text normalized to LF",
+      "sha256": "c8f9f8eeebbab20669b79b9205d059aec8d3e9c9d72191da1a488160e687a297"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6384,
+      "encoding": "text normalized to LF",
+      "sha256": "54f5c96896347b9c3e14711229f27658b72000cf48dd3069ef946bfe8e885a33"
+    },
+    {
+      "path": "requirements-study.txt",
+      "bytes": 27,
+      "encoding": "text normalized to LF",
+      "sha256": "a328fd1cf5402fff8e0c87457272ce115b5d520c34a563236609c7b586729435"
+    },
+    {
+      "path": "run.py",
+      "bytes": 130,
+      "encoding": "text normalized to LF",
+      "sha256": "190c6406ffacc9b57a2424ac393314c88056245e866a5d47b69c1993c242f1bc"
+    },
+    {
+      "path": "scripts/check_training.py",
+      "bytes": 1364,
+      "encoding": "text normalized to LF",
+      "sha256": "04b7414801ea2af9605968a5523484ff8a3e7d2bab2c079ced02ed3c5347fd44"
+    },
+    {
+      "path": "scripts/finalize_evidence.py",
+      "bytes": 3631,
+      "encoding": "text normalized to LF",
+      "sha256": "45655edbd21346b5db81e7b6240c712a0619ff367c90b989f1368fbc3b8552e5"
+    },
+    {
+      "path": "scripts/prepare_corpus.py",
+      "bytes": 7257,
+      "encoding": "text normalized to LF",
+      "sha256": "7878bca6a25f5ff65511410552839b8e1e2c5dbefba6983f2c6a6d3c6930c76d"
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "bytes": 5031,
+      "encoding": "text normalized to LF",
+      "sha256": "a2340d2862b7d364eb94c2c86d861f7791856a4dd622690fd740ab1d25eb89ab"
+    },
+    {
+      "path": "scripts/train_ranker.py",
+      "bytes": 12112,
+      "encoding": "text normalized to LF",
+      "sha256": "fcb699a04d68e6f5bdd5703c13ad032485a756206f270d4cbb69fe75e1ef9a51"
+    },
+    {
+      "path": "scripts/verify_browser.py",
+      "bytes": 10253,
+      "encoding": "text normalized to LF",
+      "sha256": "a90efd1b8f313b955da5859dca3d81bbf3d3a846f3791d7e0323aa2905d43699"
+    },
+    {
+      "path": "scripts/verify_browser_exports.py",
+      "bytes": 6644,
+      "encoding": "text normalized to LF",
+      "sha256": "fee8341d1f2c11fcf42dc95e9cfa10cb1c2a0f98726371806193c430e4e0ebdb"
+    },
+    {
+      "path": "scripts/verify_independent.py",
+      "bytes": 18107,
+      "encoding": "text normalized to LF",
+      "sha256": "f6c0cbc3b54799fa4a1bf596fcaf0f6503c48879d7a0c88c8fb6776900bb4bcd"
+    },
+    {
+      "path": "study/__init__.py",
+      "bytes": 53,
+      "encoding": "text normalized to LF",
+      "sha256": "c4dee2d20ee315704d4bc833225e01bff510bd6a9686c5fd0a71b61ecb9ff8d5"
+    },
+    {
+      "path": "study/api.py",
+      "bytes": 3784,
+      "encoding": "text normalized to LF",
+      "sha256": "357104ed052e6ee24b02b721f3ddad06272f5a772940375a3ba03a5da1cbd715"
+    },
+    {
+      "path": "study/io.py",
+      "bytes": 2470,
+      "encoding": "text normalized to LF",
+      "sha256": "fc44af15c09fe2deea2dbb9c7adce12238fab33f9fc53b275ad40f45e7d9dbc3"
+    },
+    {
+      "path": "study/metrics.py",
+      "bytes": 969,
+      "encoding": "text normalized to LF",
+      "sha256": "9235bcc99a1a4fbc116071028785025de86af255daff1f828bbb3cc6cb8d774f"
+    },
+    {
+      "path": "study/retrieval.py",
+      "bytes": 9826,
+      "encoding": "text normalized to LF",
+      "sha256": "71d3e9b02c9e0faf551b9a1951e2e8dd9e030b8e5faec26ce31bb1b474f3f017"
+    },
+    {
+      "path": "study/service.py",
+      "bytes": 20958,
+      "encoding": "text normalized to LF",
+      "sha256": "34c23213985e3b51ca975c5cde10b53747e56016395695f4ec09c62724466b67"
+    },
+    {
+      "path": "tests/async_view.test.mjs",
+      "bytes": 4000,
+      "encoding": "text normalized to LF",
+      "sha256": "42e5738ff1c833a0790f60e5faca126d244900ba2dba12565ab33efbbbe98e9b"
+    },
+    {
+      "path": "tests/test_artifacts.py",
+      "bytes": 5265,
+      "encoding": "text normalized to LF",
+      "sha256": "537e641994a5c21d68492594904d9f5f344a0e053f641371654de452b74562b6"
+    },
+    {
+      "path": "tests/test_capabilities.py",
+      "bytes": 1112,
+      "encoding": "text normalized to LF",
+      "sha256": "0d6b3773b22b4943174b73d6a1b62ad739a1ad3fdfced6769bab1baf1af51cdc"
+    },
+    {
+      "path": "tests/test_json_input.py",
+      "bytes": 3097,
+      "encoding": "text normalized to LF",
+      "sha256": "d161c957ac8cf4d0f1007095d984f227f0c7d880fa932ef85ae539887b0b7d82"
+    },
+    {
+      "path": "tests/test_ml_apps.py",
+      "bytes": 3151,
+      "encoding": "text normalized to LF",
+      "sha256": "74b4e6f0364f3631bbd94aee98aec319461d23a673d4683bc786655bbde7740e"
+    },
+    {
+      "path": "tests/test_retrieval.py",
+      "bytes": 5411,
+      "encoding": "text normalized to LF",
+      "sha256": "fa4f19dd4ccd2282358b31fa91ae0210a0bc056db9b2a1b13e2802472fe9141b"
+    },
+    {
+      "path": "tests/test_standalone.py",
+      "bytes": 2713,
+      "encoding": "text normalized to LF",
+      "sha256": "d058dce3d6a242673229fb5fe258bf15ce22b295760f55a84e37fe4c521514a6"
+    },
+    {
+      "path": "tests/test_study_http.py",
+      "bytes": 6771,
+      "encoding": "text normalized to LF",
+      "sha256": "d802cd9068c3184c7f6c93e6efc9c5c6bbc0fc38aaa0d340a916e06bd1fec437"
+    },
+    {
+      "path": "tests/ui_text_file.test.cjs",
+      "bytes": 3679,
+      "encoding": "text normalized to LF",
+      "sha256": "62ed4f1ad72a12c5905ee3bc9c4987ccca05b7740d61a6b4ba31a1f0244ff620"
+    },
+    {
+      "path": "tests/view.test.mjs",
+      "bytes": 1159,
+      "encoding": "text normalized to LF",
+      "sha256": "1511981593d5e588740fa77a6d6422f9e61193024c2eba8ce6f1bb76a899b81f"
+    },
+    {
+      "path": "web/fonts/ibmplexsans-OFL.txt",
+      "bytes": 4456,
+      "encoding": "original bytes",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "path": "web/fonts/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "encoding": "original bytes",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3"
+    },
+    {
+      "path": "web/fonts/newsreader-OFL.txt",
+      "bytes": 4394,
+      "encoding": "original bytes",
+      "sha256": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8"
+    },
+    {
+      "path": "web/fonts/Newsreader.ttf",
+      "bytes": 451664,
+      "encoding": "original bytes",
+      "sha256": "8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1"
+    },
+    {
+      "path": "web/fonts/sources.json",
+      "bytes": 1293,
+      "encoding": "text normalized to LF",
+      "sha256": "fb142e542d65b87d9e8f086aa3b5255f237186d05e9a1d77efb6c980dc8e73cd"
+    },
+    {
+      "path": "web/fonts.css",
+      "bytes": 302,
+      "encoding": "text normalized to LF",
+      "sha256": "1c3fb498c0136c2947209f142857e313e6bc89d287496f05414694deecdc6e0e"
+    },
+    {
+      "path": "web/legacy.css",
+      "bytes": 1002,
+      "encoding": "text normalized to LF",
+      "sha256": "8a6b44ec336d9e2ae25c0bf09c8ea3f411d618d41ead1675292079fbc47555e9"
+    },
+    {
+      "path": "web/studio.css",
+      "bytes": 12293,
+      "encoding": "text normalized to LF",
+      "sha256": "d72099aa2f7157a24a88767507ce2edc8a00d967652cddd06640aaabd63aa894"
+    },
+    {
+      "path": "web/studio.html",
+      "bytes": 6052,
+      "encoding": "text normalized to LF",
+      "sha256": "333e1bc62fc0c990e154185b093cd2740b3f6cabb6859bed9179335a1f437857"
+    },
+    {
+      "path": "web/studio.js",
+      "bytes": 17436,
+      "encoding": "text normalized to LF",
+      "sha256": "8b542b8c8038a52ce3a0b7146e5e8faa90f5020a2cae74f5aad00ce41e13aaba"
+    },
+    {
+      "path": "web/view.js",
+      "bytes": 1095,
+      "encoding": "text normalized to LF",
+      "sha256": "23b9d02fd5d816c8ee0d9b1a23584706be46342f368c04e2cf021de56d068943"
+    }
+  ]
+}

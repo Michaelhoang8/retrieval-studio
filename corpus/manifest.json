@@ -1,0 +1,52 @@
+{
+  "schema": "retrieval-studio/corpus-v1",
+  "split_salt": "retrieval-studio/squad-v1/article-split-2026-11-29",
+  "source_sha256": {
+    "train-v1.1.json": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+    "dev-v1.1.json": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9"
+  },
+  "publisher_articles": 490,
+  "publisher_passages": 20963,
+  "publisher_questions": 98169,
+  "answer_span_quarantine": [],
+  "supervision_exclusions": {
+    "question_shared_across_splits": 24
+  },
+  "per_article_question_caps": {
+    "train": 12,
+    "tuning": 8,
+    "heldout": 20
+  },
+  "selected_queries": {
+    "heldout": 960,
+    "train": 4068,
+    "tuning": 824
+  },
+  "selected_articles": {
+    "train": 339,
+    "tuning": 103,
+    "heldout": 48
+  },
+  "files": {
+    "passages": {
+      "file": "corpus/passages.jsonl.gz",
+      "rows": 20963,
+      "logical_sha256": "d70eaf7d6364d2a9b5e14ffdded7f4e2fe8a11b7e1ea8f8f62403f950fa57195",
+      "gzip_sha256": "8a7ae3510c28666971935f305bf5548c06e31cf4730f28f1d83ab0f29adba735"
+    },
+    "queries": {
+      "file": "corpus/queries.jsonl.gz",
+      "rows": 5852,
+      "logical_sha256": "deaf39c9cdda93065b151b00e9aab4917e221b3d7293adb1d1ef48d9eda07199",
+      "gzip_sha256": "739ce1cf17a96211c08f88d20cd1af5fa0889304dcd90b89516e99de1e18502d"
+    }
+  },
+  "contract": [
+    "All source paragraphs are indexed; only question supervision is sampled.",
+    "Official dev titles are held out; training titles split deterministically before learning.",
+    "Exact publisher paragraph text and code-point answer offsets are preserved.",
+    "Known parent paragraph is one positive, not an exhaustive relevance judgment.",
+    "Corpus-wide vocabulary/IDF is unsupervised transductive indexing, not held-out query training.",
+    "No answer text, answer offsets, question IDs or title identity enter ranking features."
+  ]
+}

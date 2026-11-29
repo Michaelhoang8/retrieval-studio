@@ -1,0 +1,30 @@
+[
+  {
+    "file": "web/fonts/Newsreader.ttf",
+    "source": "https://api.github.com/repos/google/fonts/git/blobs/ad4a9a8c44ec328c80b61c773f1ba02f6b5ed292",
+    "git_blob": "ad4a9a8c44ec328c80b61c773f1ba02f6b5ed292",
+    "sha256": "8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1",
+    "bytes": 451664
+  },
+  {
+    "file": "web/fonts/newsreader-OFL.txt",
+    "source": "https://api.github.com/repos/google/fonts/git/blobs/d2d4f407109e9c74b8ab502fc79b912408ab8e41",
+    "git_blob": "d2d4f407109e9c74b8ab502fc79b912408ab8e41",
+    "sha256": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8",
+    "bytes": 4394
+  },
+  {
+    "file": "web/fonts/IBMPlexSans.ttf",
+    "source": "https://api.github.com/repos/google/fonts/git/blobs/30f837e8b02e8ecddce6cbebc425b1f422392515",
+    "git_blob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+    "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+    "bytes": 537244
+  },
+  {
+    "file": "web/fonts/ibmplexsans-OFL.txt",
+    "source": "https://api.github.com/repos/google/fonts/git/blobs/c35c4c618fab33da8695177b3a6cefe0810b7b28",
+    "git_blob": "c35c4c618fab33da8695177b3a6cefe0810b7b28",
+    "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+    "bytes": 4456
+  }
+]

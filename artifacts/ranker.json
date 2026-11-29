@@ -1,0 +1,270 @@
+{
+  "schema": "retrieval-studio/ranker-v1",
+  "candidate_count": 40,
+  "feature_version": "lexical-positional-v1",
+  "models": {
+    "reranker": {
+      "feature_version": "lexical-positional-v1",
+      "features": [
+        "bm25",
+        "tfidf_cosine",
+        "idf_coverage",
+        "term_coverage",
+        "title_coverage",
+        "ordered_bigram_coverage",
+        "compact_match_window",
+        "inverse_log_length"
+      ],
+      "mean": [
+        17.11833697349752,
+        0.19275258675050289,
+        0.4979383046439496,
+        0.49672350201964427,
+        0.06860334249600451,
+        0.11276296872191163,
+        0.48699950347030757,
+        0.23622139095356862
+      ],
+      "scale": [
+        7.431332557463518,
+        0.08034935683796572,
+        0.20201104957750524,
+        0.19505046735118126,
+        0.11834792070818671,
+        0.1906502433310846,
+        0.3721292887439947,
+        0.023949308013439894
+      ],
+      "weights": [
+        0.1471851814027098,
+        0.12871710262434036,
+        0.1799727305592349,
+        0.13956579149521967,
+        0.04232695449610135,
+        0.18695618953304344,
+        0.052197637927042115,
+        -0.0033200078036859267
+      ],
+      "regularization": 1.0,
+      "active_features": [
+        "bm25",
+        "tfidf_cosine",
+        "idf_coverage",
+        "term_coverage",
+        "title_coverage",
+        "ordered_bigram_coverage",
+        "compact_match_window",
+        "inverse_log_length"
+      ],
+      "iterations": 9,
+      "objective": 0.4882757355090378,
+      "maximum_gradient": 4.854539936705038e-09
+    },
+    "without_position": {
+      "feature_version": "lexical-positional-v1",
+      "features": [
+        "bm25",
+        "tfidf_cosine",
+        "idf_coverage",
+        "term_coverage",
+        "title_coverage",
+        "ordered_bigram_coverage",
+        "compact_match_window",
+        "inverse_log_length"
+      ],
+      "mean": [
+        17.11833697349752,
+        0.19275258675050289,
+        0.4979383046439496,
+        0.49672350201964427,
+        0.06860334249600451,
+        0.11276296872191163,
+        0.48699950347030757,
+        0.23622139095356862
+      ],
+      "scale": [
+        7.431332557463518,
+        0.08034935683796572,
+        0.20201104957750524,
+        0.19505046735118126,
+        0.11834792070818671,
+        0.1906502433310846,
+        0.3721292887439947,
+        0.023949308013439894
+      ],
+      "weights": [
+        0.166975198638278,
+        0.1470777135465008,
+        0.20477222705477488,
+        0.16401691031769688,
+        0.0443796538418755,
+        0.0,
+        0.0,
+        -0.004439102207140323
+      ],
+      "regularization": 1.0,
+      "active_features": [
+        "bm25",
+        "tfidf_cosine",
+        "idf_coverage",
+        "term_coverage",
+        "title_coverage",
+        "inverse_log_length"
+      ],
+      "iterations": 8,
+      "objective": 0.5155151890299136,
+      "maximum_gradient": 2.831916542933577e-08
+    }
+  },
+  "default": "reranker",
+  "corpus_manifest_sha256": "a00f795acc7d6af26e3bb05598ed157dbde158a051bcfd5f95da58064fc4a262",
+  "source_sha256": {
+    "train-v1.1.json": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+    "dev-v1.1.json": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9"
+  },
+  "training_source_sha256_lf": {
+    "study/io.py": "fc44af15c09fe2deea2dbb9c7adce12238fab33f9fc53b275ad40f45e7d9dbc3",
+    "study/retrieval.py": "71d3e9b02c9e0faf551b9a1951e2e8dd9e030b8e5faec26ce31bb1b474f3f017",
+    "study/metrics.py": "9235bcc99a1a4fbc116071028785025de86af255daff1f828bbb3cc6cb8d774f",
+    "scripts/prepare_corpus.py": "7878bca6a25f5ff65511410552839b8e1e2c5dbefba6983f2c6a6d3c6930c76d",
+    "scripts/train_ranker.py": "fcb699a04d68e6f5bdd5703c13ad032485a756206f270d4cbb69fe75e1ef9a51"
+  },
+  "training_pairs": 20294,
+  "training_feature_rows": 24362,
+  "selection": {
+    "metric": "tuning MRR@10",
+    "candidates": [
+      {
+        "family": "reranker",
+        "regularization": 0.001,
+        "tuning": {
+          "hit1": 0.6893203883495146,
+          "hit5": 0.8519417475728155,
+          "hit10": 0.8919902912621359,
+          "mrr10": 0.7604542302357837,
+          "ndcg10": 0.7924944518970215,
+          "candidate_hit": 0.9611650485436893
+        },
+        "objective": 0.3255771473984924,
+        "iterations": 24
+      },
+      {
+        "family": "reranker",
+        "regularization": 0.01,
+        "tuning": {
+          "hit1": 0.7148058252427184,
+          "hit5": 0.8616504854368932,
+          "hit10": 0.9065533980582524,
+          "mrr10": 0.7805203999075359,
+          "ndcg10": 0.8110201248938164,
+          "candidate_hit": 0.9611650485436893
+        },
+        "objective": 0.3411563838010563,
+        "iterations": 20
+      },
+      {
+        "family": "reranker",
+        "regularization": 0.1,
+        "tuning": {
+          "hit1": 0.7354368932038835,
+          "hit5": 0.8689320388349514,
+          "hit10": 0.9223300970873787,
+          "mrr10": 0.7968716289104639,
+          "ndcg10": 0.8269737098277117,
+          "candidate_hit": 0.9611650485436893
+        },
+        "objective": 0.3818225700980229,
+        "iterations": 15
+      },
+      {
+        "family": "reranker",
+        "regularization": 1.0,
+        "tuning": {
+          "hit1": 0.7354368932038835,
+          "hit5": 0.8786407766990292,
+          "hit10": 0.9199029126213593,
+          "mrr10": 0.7989713361072585,
+          "ndcg10": 0.8283160104647083,
+          "candidate_hit": 0.9611650485436893
+        },
+        "objective": 0.4882757355090378,
+        "iterations": 9
+      },
+      {
+        "family": "without_position",
+        "regularization": 0.001,
+        "tuning": {
+          "hit1": 0.6844660194174758,
+          "hit5": 0.8628640776699029,
+          "hit10": 0.9029126213592233,
+          "mrr10": 0.7627566843889658,
+          "ndcg10": 0.7970478703208739,
+          "candidate_hit": 0.9611650485436893
+        },
+        "objective": 0.37352521323234666,
+        "iterations": 19
+      },
+      {
+        "family": "without_position",
+        "regularization": 0.01,
+        "tuning": {
+          "hit1": 0.7075242718446602,
+          "hit5": 0.8713592233009708,
+          "hit10": 0.9101941747572816,
+          "mrr10": 0.7816588650023116,
+          "ndcg10": 0.8131116515265829,
+          "candidate_hit": 0.9611650485436893
+        },
+        "objective": 0.386052288346977,
+        "iterations": 17
+      },
+      {
+        "family": "without_position",
+        "regularization": 0.1,
+        "tuning": {
+          "hit1": 0.7075242718446602,
+          "hit5": 0.8798543689320388,
+          "hit10": 0.9150485436893204,
+          "mrr10": 0.7815481006318384,
+          "ndcg10": 0.8141984773714268,
+          "candidate_hit": 0.9611650485436893
+        },
+        "objective": 0.4191876453233603,
+        "iterations": 15
+      },
+      {
+        "family": "without_position",
+        "regularization": 1.0,
+        "tuning": {
+          "hit1": 0.7075242718446602,
+          "hit5": 0.8762135922330098,
+          "hit10": 0.912621359223301,
+          "mrr10": 0.7821356333795654,
+          "ndcg10": 0.814109609210235,
+          "candidate_hit": 0.9611650485436893
+        },
+        "objective": 0.5155151890299136,
+        "iterations": 8
+      }
+    ],
+    "baseline": {
+      "bm25": {
+        "hit1": 0.6771844660194175,
+        "hit5": 0.875,
+        "hit10": 0.9114077669902912,
+        "mrr10": 0.7614381067961165,
+        "ndcg10": 0.7982408726704959,
+        "candidate_hit": 0.9611650485436893
+      },
+      "tfidf": {
+        "hit1": 0.5825242718446602,
+        "hit5": 0.8106796116504854,
+        "hit10": 0.8701456310679612,
+        "mrr10": 0.6842324510710432,
+        "ndcg10": 0.7295600358816672,
+        "candidate_hit": 0.9575242718446602
+      }
+    }
+  },
+  "training_contract": "Five top BM25 non-parent negatives per training query; known parent added even if candidate retrieval misses. Parent-only labels are incomplete, so other relevant passages may be false negatives. No answer spans used as features. Train-only mean/scale; pairwise logistic plus L2, no intercept."
+}

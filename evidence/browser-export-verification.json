@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-11-29T21:09:48.107340+00:00",
+  "passed": true,
+  "method": "Independent full-corpus lexical scores and model multiplication; no application imports. Actual parent CUA downloads reconciled against original publisher bytes and retained evaluation.",
+  "query": "What is the role of chlorophyll in photosynthesis?",
+  "corpus_passages_scored": 20963,
+  "candidate_count": 40,
+  "returned_rankings_and_citations_verified": 10,
+  "maximum_score_feature_contribution_difference": 1.1102230246251565e-16,
+  "evaluation_exactly_matches_retained_artifact": true,
+  "files": [
+    {
+      "path": "evidence/browser-citation.json",
+      "bytes": 1132,
+      "sha256": "9a9345c97eee827ed44733cb695b942662d313e2c4392db745d505a47a454943"
+    },
+    {
+      "path": "evidence/browser-results.json",
+      "bytes": 31063,
+      "sha256": "cf385949e6887c9a44bd0246d8cf4095adec661e9d1cbd8c6aa87568b9b86962"
+    },
+    {
+      "path": "evidence/browser-evaluation.json",
+      "bytes": 2768,
+      "sha256": "9432aa2965ef9e50ad2a18adab037361b040167d1696a5a0e392af9a6efc3897"
+    }
+  ],
+  "limits": "Verifies downloaded content. Browser click/save observations are recorded separately by the parent; timings are not reproduced."
+}

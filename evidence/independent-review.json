@@ -1,0 +1,122 @@
+{
+  "reviewed_utc": "2026-11-29T20:55:08.079063+00:00",
+  "reviewer": "analytics_engineering peer agent",
+  "passed": true,
+  "source_review": "Read-only statistical review of split selection, pairwise objective, train-only scaling, tuning selection, model freeze, metrics and fixed-model article-cluster bootstrap. No material finding.",
+  "independent_execution": {
+    "method": "Separate stdlib Python calculations over retained gzip JSONL; no study modules imported. NumPy 2.3.5 used only to reconstruct bootstrap sampling and percentiles.",
+    "heldout_cases": 960,
+    "methods": 4,
+    "metrics_per_method": 6,
+    "split_query_counts": {
+      "train": 4068,
+      "tuning": 824,
+      "heldout": 960
+    },
+    "cross_split_selected_title_context_normalized_question_overlap": 0,
+    "article_clusters": 48,
+    "questions_per_heldout_article": 20,
+    "maximum_aggregate_metric_error": 0,
+    "per_query_metrics_exact": true,
+    "both_reranked_ordered_ids_exact": true,
+    "reranker_candidate_sets_equal_bm25": true,
+    "metrics": {
+      "bm25": {
+        "hit1": 0.7072916666666667,
+        "hit5": 0.8760416666666667,
+        "hit10": 0.9177083333333333,
+        "mrr10": 0.7814595734126984,
+        "ndcg10": 0.8145829368069974,
+        "candidate_hit": 0.9552083333333333
+      },
+      "tfidf": {
+        "hit1": 0.61875,
+        "hit5": 0.8291666666666667,
+        "hit10": 0.8854166666666666,
+        "mrr10": 0.7099177414021164,
+        "ndcg10": 0.7525220135480841,
+        "candidate_hit": 0.946875
+      },
+      "reranker": {
+        "hit1": 0.7489583333333333,
+        "hit5": 0.8885416666666667,
+        "hit10": 0.9229166666666667,
+        "mrr10": 0.810770916005291,
+        "ndcg10": 0.8381132918545212,
+        "candidate_hit": 0.9552083333333333
+      },
+      "without_position": {
+        "hit1": 0.7364583333333333,
+        "hit5": 0.890625,
+        "hit10": 0.921875,
+        "mrr10": 0.8025818452380952,
+        "ndcg10": 0.8317184153586968,
+        "candidate_hit": 0.9552083333333333
+      }
+    },
+    "paired_cluster_intervals": [
+      {
+        "metric": "paired MRR@10 difference",
+        "method": "reranker",
+        "baseline": "bm25",
+        "estimate": 0.02931134259259259,
+        "percentile95": [
+          0.01666492022156085,
+          0.043280877976190464
+        ],
+        "article_clusters": 48,
+        "resamples": 2000,
+        "seed": 20261129,
+        "scope": "Conditional on fixed trained models, selected queries and known-parent labels; not training or population uncertainty."
+      },
+      {
+        "metric": "paired MRR@10 difference",
+        "method": "without_position",
+        "baseline": "bm25",
+        "estimate": 0.02112227182539683,
+        "percentile95": [
+          0.009739417989417989,
+          0.0320274677579365
+        ],
+        "article_clusters": 48,
+        "resamples": 2000,
+        "seed": 20261129,
+        "scope": "Conditional on fixed trained models, selected queries and known-parent labels; not training or population uncertainty."
+      }
+    ]
+  },
+  "limits": [
+    "No retraining, live endpoints, browser actions or source mutations performed.",
+    "Recomputed ranking scores from retained feature vectors and weights; did not independently reconstruct every lexical feature or original publisher row.",
+    "Known-parent labels are incomplete; corpus-wide indexing is explicitly transductive; bootstrap is conditional on fixed models and selected queries."
+  ],
+  "source_sha256": {
+    "study/retrieval.py": "71d3e9b02c9e0faf551b9a1951e2e8dd9e030b8e5faec26ce31bb1b474f3f017",
+    "study/metrics.py": "9235bcc99a1a4fbc116071028785025de86af255daff1f828bbb3cc6cb8d774f",
+    "study/service.py": "34c23213985e3b51ca975c5cde10b53747e56016395695f4ec09c62724466b67",
+    "scripts/prepare_corpus.py": "7878bca6a25f5ff65511410552839b8e1e2c5dbefba6983f2c6a6d3c6930c76d",
+    "scripts/train_ranker.py": "fcb699a04d68e6f5bdd5703c13ad032485a756206f270d4cbb69fe75e1ef9a51",
+    "artifacts/ranker.json": "ea201c31981aab72d1b5bc95dcd2b1d7ac5c6a0b6cbb31fa108cc9319cb13476",
+    "artifacts/evaluation.json": "d44a84f5d6886cb3ed4bf0153332f7d66250d174027cb2bee77550c8bc55606b",
+    "artifacts/heldout.jsonl.gz": "99b02c5aa4b52264bae81ff4b4f343d1c28e897329b9d9c61c7af0af9eaf13a5",
+    "corpus/queries.jsonl.gz": "739ce1cf17a96211c08f88d20cd1af5fa0889304dcd90b89516e99de1e18502d"
+  },
+  "hash_policy": "Exact gzip bytes; UTF-8 LF-normalized text.",
+  "followup": {
+    "reviewed_utc": "2026-11-29T21:05:52.331484+00:00",
+    "change": "Owner added explicit UTF-8 encoding to artifact reads and regenerated source bindings. Recomputed all 960 current-weight rerank orders and 24 aggregate metrics against retained earlier findings, with exact agreement; independently reconstructed both cluster intervals again.",
+    "maximum_interval_endpoint_difference": 0.0,
+    "limits": "No new training execution. Original model arrays were not separately retained by this reviewer, so this establishes current-weight numerical agreement on retained cases rather than a direct old/new array byte comparison."
+  },
+  "previous_source_sha256": {
+    "study/retrieval.py": "71d3e9b02c9e0faf551b9a1951e2e8dd9e030b8e5faec26ce31bb1b474f3f017",
+    "study/metrics.py": "9235bcc99a1a4fbc116071028785025de86af255daff1f828bbb3cc6cb8d774f",
+    "study/service.py": "853ae45e49d4a87429bc046a0c640eb6a5e4450f57855c0b39b9a8bc81847ab0",
+    "scripts/prepare_corpus.py": "7878bca6a25f5ff65511410552839b8e1e2c5dbefba6983f2c6a6d3c6930c76d",
+    "scripts/train_ranker.py": "50b65c05f96572eb0e1c63c7462468aa3cd802b13bb8fc6c0b216133a833f3e1",
+    "artifacts/ranker.json": "507a69fc9d3a6299b344e5af3f01333da1ccfa90c9f8929ad92a6d21ea993af8",
+    "artifacts/evaluation.json": "236b2325f274c6a77fe83db4fbcd947823ef67ac263f3859e92a5d16c480ed91",
+    "artifacts/heldout.jsonl.gz": "2115c2cf35f0b4a2e9802cf1902866c98bdd28df7345ab38ddbf6ed0c116ca6e",
+    "corpus/queries.jsonl.gz": "739ce1cf17a96211c08f88d20cd1af5fa0889304dcd90b89516e99de1e18502d"
+  }
+}

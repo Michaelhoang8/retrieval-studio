@@ -1,0 +1,755 @@
+{
+  "query": "What is the role of chlorophyll in photosynthesis?",
+  "algorithm": "reranker",
+  "results": [
+    {
+      "rank": 1,
+      "id": "b938cba2c27e0a54f2dab991",
+      "title": "Chloroplast",
+      "text": "Chloroplasts' main role is to conduct photosynthesis, where the photosynthetic pigment chlorophyll captures the energy from sunlight and converts it and stores it in the energy-storage molecules ATP and NADPH while freeing oxygen from water. They then use the ATP and NADPH to make organic molecules from carbon dioxide in a process known as the Calvin cycle. Chloroplasts carry out a number of other functions, including fatty acid synthesis, much amino acid synthesis, and the immune response in plants. The number of chloroplasts per cell varies from 1 in algae up to 100 in plants like Arabidopsis and wheat.",
+      "score": 0.7374067873866483,
+      "features": {
+        "bm25": 18.18495940919433,
+        "tfidf_cosine": 0.21928905074473695,
+        "idf_coverage": 1,
+        "term_coverage": 1,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 0.5,
+        "inverse_log_length": 0.23868315209103041
+      },
+      "model_contributions": {
+        "bm25": 0.021125553926201877,
+        "tfidf_cosine": 0.04251056752229029,
+        "idf_coverage": 0.4472894646674258,
+        "term_coverage": 0.3601128658415659,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": 0.0018235468995709463,
+        "inverse_log_length": -0.0003412652333252112
+      },
+      "terms": [
+        {
+          "term": "chlorophyll",
+          "term_frequency": 1,
+          "document_frequency": 19,
+          "idf": 6.980147494352356,
+          "bm25_contribution": 7.5256880697691715
+        },
+        {
+          "term": "photosynthesis",
+          "term_frequency": 1,
+          "document_frequency": 38,
+          "idf": 6.299903718628318,
+          "bm25_contribution": 6.792279145152155
+        },
+        {
+          "term": "role",
+          "term_frequency": 1,
+          "document_frequency": 580,
+          "idf": 3.586672158784111,
+          "bm25_contribution": 3.8669921942730032
+        }
+      ],
+      "highlights": [
+        {
+          "start": 19,
+          "end": 23,
+          "term": "role"
+        },
+        {
+          "start": 38,
+          "end": 52,
+          "term": "photosynthesis"
+        },
+        {
+          "start": 87,
+          "end": 98,
+          "term": "chlorophyll"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "b938cba2c27e0a54f2dab991",
+        "title": "Chloroplast",
+        "source": "dev-v1.1.json",
+        "source_sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+        "article_ordinal": 39,
+        "paragraph_ordinal": 0,
+        "text_sha256": "f1e408e2a397ac6df80e2747f91077cde0f7e3e409558fa1ab2426b316df0232",
+        "article_url": "https://en.wikipedia.org/wiki/Chloroplast",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    },
+    {
+      "rank": 2,
+      "id": "e05c265fd2f2eebb95222fac",
+      "title": "Green",
+      "text": "Green is common in nature, as many plants are green because of a complex chemical known as chlorophyll, which is involved in photosynthesis. Chlorophyll absorbs the long wavelengths of light (red) and short wavelengths of light (blue) much more efficiently than the wavelengths that appear green to the human eye, so light reflected by plants is enriched in green. Chlorophyll absorbs green light poorly because it first arose in organisms living in oceans where purple halobacteria were already exploiting photosynthesis. Their purple color arose because they extracted energy in the green portion of the spectrum using bacteriorhodopsin. The new organisms that then later came to dominate the extraction of light were selected to exploit those portions of the spectrum not used by the halobacteria.",
+      "score": 0.594023339434952,
+      "features": {
+        "bm25": 20.731970679821288,
+        "tfidf_cosine": 0.3209289076504912,
+        "idf_coverage": 0.787352167950518,
+        "term_coverage": 0.6666666666666666,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 1,
+        "inverse_log_length": 0.2302128900546512
+      },
+      "model_contributions": {
+        "bm25": 0.07157173070582522,
+        "tfidf_cosine": 0.20533437105869293,
+        "idf_coverage": 0.2578403673953305,
+        "term_coverage": 0.12160059191481075,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": 0.07195728738425411,
+        "inverse_log_length": 0.0008329372131196913
+      },
+      "terms": [
+        {
+          "term": "chlorophyll",
+          "term_frequency": 3,
+          "document_frequency": 19,
+          "idf": 6.980147494352356,
+          "bm25_contribution": 11.682946131157937
+        },
+        {
+          "term": "photosynthesis",
+          "term_frequency": 2,
+          "document_frequency": 38,
+          "idf": 6.299903718628318,
+          "bm25_contribution": 9.049024548663349
+        }
+      ],
+      "highlights": [
+        {
+          "start": 91,
+          "end": 102,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 125,
+          "end": 139,
+          "term": "photosynthesis"
+        },
+        {
+          "start": 141,
+          "end": 152,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 365,
+          "end": 376,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 507,
+          "end": 521,
+          "term": "photosynthesis"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "e05c265fd2f2eebb95222fac",
+        "title": "Green",
+        "source": "train-v1.1.json",
+        "source_sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+        "article_ordinal": 292,
+        "paragraph_ordinal": 12,
+        "text_sha256": "954c04c6105c8e12760e2cd5657fcd632034a2dec919ec7d80ff08b195cbd03e",
+        "article_url": "https://en.wikipedia.org/wiki/Green",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    },
+    {
+      "rank": 3,
+      "id": "d39ec9ce12e54a1533e7b920",
+      "title": "Botany",
+      "text": "Plants and various other groups of photosynthetic eukaryotes collectively known as \"algae\" have unique organelles known as chloroplasts. Chloroplasts are thought to be descended from cyanobacteria that formed endosymbiotic relationships with ancient plant and algal ancestors. Chloroplasts and cyanobacteria contain the blue-green pigment chlorophyll a. Chlorophyll a (as well as its plant and green algal-specific cousin chlorophyll b)[a] absorbs light in the blue-violet and orange/red parts of the spectrum while reflecting and transmitting the green light that we see as the characteristic colour of these organisms. The energy in the red and blue light that these pigments absorb is used by chloroplasts to make energy-rich carbon compounds from carbon dioxide and water by oxygenic photosynthesis, a process that generates molecular oxygen (O2) as a by-product.",
+      "score": 0.3000605073559886,
+      "features": {
+        "bm25": 17.586318462975065,
+        "tfidf_cosine": 0.25880755800303934,
+        "idf_coverage": 0.787352167950518,
+        "term_coverage": 0.6666666666666666,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 0.05405405405405406,
+        "inverse_log_length": 0.22630370469475658
+      },
+      "model_contributions": {
+        "bm25": 0.0092688545276694,
+        "tfidf_cosine": 0.10581795359864202,
+        "idf_coverage": 0.2578403673953305,
+        "term_coverage": 0.12160059191481075,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": -0.060728167586768106,
+        "inverse_log_length": 0.0013748537433852684
+      },
+      "terms": [
+        {
+          "term": "chlorophyll",
+          "term_frequency": 3,
+          "document_frequency": 19,
+          "idf": 6.980147494352356,
+          "bm25_contribution": 11.456728550752967
+        },
+        {
+          "term": "photosynthesis",
+          "term_frequency": 1,
+          "document_frequency": 38,
+          "idf": 6.299903718628318,
+          "bm25_contribution": 6.129589912222097
+        }
+      ],
+      "highlights": [
+        {
+          "start": 339,
+          "end": 350,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 354,
+          "end": 365,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 422,
+          "end": 433,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 788,
+          "end": 802,
+          "term": "photosynthesis"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "d39ec9ce12e54a1533e7b920",
+        "title": "Botany",
+        "source": "train-v1.1.json",
+        "source_sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+        "article_ordinal": 222,
+        "paragraph_ordinal": 17,
+        "text_sha256": "0f7667bcc54c35a82f20258de00765c6e95e633144bc7bac4b703c5abdc29715",
+        "article_url": "https://en.wikipedia.org/wiki/Botany",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    },
+    {
+      "rank": 4,
+      "id": "39125aa4f3e61db826322bde",
+      "title": "Botany",
+      "text": "The bodies of vascular plants including clubmosses, ferns and seed plants (gymnosperms and angiosperms) generally have aerial and subterranean subsystems. The shoots consist of stems bearing green photosynthesising leaves and reproductive structures. The underground vascularised roots bear root hairs at their tips and generally lack chlorophyll. Non-vascular plants, the liverworts, hornworts and mosses do not produce ground-penetrating vascular roots and most of the plant participates in photosynthesis. The sporophyte generation is nonphotosynthetic in liverworts but may be able to contribute part of its energy needs by photosynthesis in mosses and hornworts.",
+      "score": 0.23790574218676877,
+      "features": {
+        "bm25": 17.479818341137154,
+        "tfidf_cosine": 0.21585070179680726,
+        "idf_coverage": 0.787352167950518,
+        "term_coverage": 0.6666666666666666,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 0.13333333333333333,
+        "inverse_log_length": 0.24325728130826463
+      },
+      "model_contributions": {
+        "bm25": 0.0071595101226231625,
+        "tfidf_cosine": 0.037002442357312766,
+        "idf_coverage": 0.2578403673953305,
+        "term_coverage": 0.12160059191481075,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": -0.04960786278919672,
+        "inverse_log_length": -0.0009753605770304745
+      },
+      "terms": [
+        {
+          "term": "photosynthesis",
+          "term_frequency": 2,
+          "document_frequency": 38,
+          "idf": 6.299903718628318,
+          "bm25_contribution": 9.706969348584852
+        },
+        {
+          "term": "chlorophyll",
+          "term_frequency": 1,
+          "document_frequency": 19,
+          "idf": 6.980147494352356,
+          "bm25_contribution": 7.7728489925523
+        }
+      ],
+      "highlights": [
+        {
+          "start": 335,
+          "end": 346,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 493,
+          "end": 507,
+          "term": "photosynthesis"
+        },
+        {
+          "start": 628,
+          "end": 642,
+          "term": "photosynthesis"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "39125aa4f3e61db826322bde",
+        "title": "Botany",
+        "source": "train-v1.1.json",
+        "source_sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+        "article_ordinal": 222,
+        "paragraph_ordinal": 42,
+        "text_sha256": "4d5c723455645bee3f6f77b9f88153f6b50f5b60f9ade35d572dc471260db66b",
+        "article_url": "https://en.wikipedia.org/wiki/Botany",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    },
+    {
+      "rank": 5,
+      "id": "27b6df8a3f381fc23d1fcded",
+      "title": "Chloroplast",
+      "text": "The most common dinophyte chloroplast is the peridinin-type chloroplast, characterized by the carotenoid pigment peridinin in their chloroplasts, along with chlorophyll a and chlorophyll c2. Peridinin is not found in any other group of chloroplasts. The peridinin chloroplast is bounded by three membranes (occasionally two), having lost the red algal endosymbiont's original cell membrane. The outermost membrane is not connected to the endoplasmic reticulum. They contain a pyrenoid, and have triplet-stacked thylakoids. Starch is found outside the chloroplast An important feature of these chloroplasts is that their chloroplast DNA is highly reduced and fragmented into many small circles. Most of the genome has migrated to the nucleus, and only critical photosynthesis-related genes remain in the chloroplast.",
+      "score": 0.22032024731938976,
+      "features": {
+        "bm25": 16.618610686296115,
+        "tfidf_cosine": 0.22306661996277338,
+        "idf_coverage": 0.787352167950518,
+        "term_coverage": 0.6666666666666666,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 0.03636363636363636,
+        "inverse_log_length": 0.23233849357411737
+      },
+      "model_contributions": {
+        "bm25": -0.009897592883199737,
+        "tfidf_cosine": 0.04856211272244793,
+        "idf_coverage": 0.2578403673953305,
+        "term_coverage": 0.12160059191481075,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": -0.0632095579134989,
+        "inverse_log_length": 0.0005382723205804294
+      },
+      "terms": [
+        {
+          "term": "chlorophyll",
+          "term_frequency": 2,
+          "document_frequency": 19,
+          "idf": 6.980147494352356,
+          "bm25_contribution": 10.155170521451382
+        },
+        {
+          "term": "photosynthesis",
+          "term_frequency": 1,
+          "document_frequency": 38,
+          "idf": 6.299903718628318,
+          "bm25_contribution": 6.463440164844732
+        }
+      ],
+      "highlights": [
+        {
+          "start": 157,
+          "end": 168,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 175,
+          "end": 186,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 760,
+          "end": 774,
+          "term": "photosynthesis"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "27b6df8a3f381fc23d1fcded",
+        "title": "Chloroplast",
+        "source": "dev-v1.1.json",
+        "source_sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+        "article_ordinal": 39,
+        "paragraph_ordinal": 14,
+        "text_sha256": "c69d98ffc2d3199840ab26b75a9a7116cd8520e04dda0c147c027a8f896c26fe",
+        "article_url": "https://en.wikipedia.org/wiki/Chloroplast",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    },
+    {
+      "rank": 6,
+      "id": "3a278b537f4042ee8f62fd62",
+      "title": "Chloroplast",
+      "text": "One of the main functions of the chloroplast is its role in photosynthesis, the process by which light is transformed into chemical energy, to subsequently produce food in the form of sugars. Water (H2O) and carbon dioxide (CO2) are used in photosynthesis, and sugar and oxygen (O2) is made, using light energy. Photosynthesis is divided into two stages—the light reactions, where water is split to produce oxygen, and the dark reactions, or Calvin cycle, which builds sugar molecules from carbon dioxide. The two phases are linked by the energy carriers adenosine triphosphate (ATP) and nicotinamide adenine dinucleotide phosphate (NADP+).",
+      "score": 0.11147454782318698,
+      "features": {
+        "bm25": 14.932474974517895,
+        "tfidf_cosine": 0.2041847481232832,
+        "idf_coverage": 0.5861586544997083,
+        "term_coverage": 0.6666666666666666,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 1,
+        "inverse_log_length": 0.24044917348149392
+      },
+      "model_contributions": {
+        "bm25": -0.04329324415955334,
+        "tfidf_cosine": 0.018313957280400774,
+        "idf_coverage": 0.07859598416838229,
+        "term_coverage": 0.12160059191481075,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": 0.07195728738425411,
+        "inverse_log_length": -0.0005860825280263681
+      },
+      "terms": [
+        {
+          "term": "photosynthesis",
+          "term_frequency": 3,
+          "document_frequency": 38,
+          "idf": 6.299903718628318,
+          "bm25_contribution": 11.01566410553906
+        },
+        {
+          "term": "role",
+          "term_frequency": 1,
+          "document_frequency": 580,
+          "idf": 3.586672158784111,
+          "bm25_contribution": 3.916810868978835
+        }
+      ],
+      "highlights": [
+        {
+          "start": 52,
+          "end": 56,
+          "term": "role"
+        },
+        {
+          "start": 60,
+          "end": 74,
+          "term": "photosynthesis"
+        },
+        {
+          "start": 241,
+          "end": 255,
+          "term": "photosynthesis"
+        },
+        {
+          "start": 312,
+          "end": 326,
+          "term": "photosynthesis"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "3a278b537f4042ee8f62fd62",
+        "title": "Chloroplast",
+        "source": "dev-v1.1.json",
+        "source_sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+        "article_ordinal": 39,
+        "paragraph_ordinal": 49,
+        "text_sha256": "ad2415e913bc652c1fd25b2664004ffdaa61ea5bafe9e86e0ff9be88051a92ae",
+        "article_url": "https://en.wikipedia.org/wiki/Chloroplast",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    },
+    {
+      "rank": 7,
+      "id": "e67888160920b6532d43ff25",
+      "title": "Chloroplast",
+      "text": "Embedded in the thylakoid membranes are important protein complexes which carry out the light reactions of photosynthesis. Photosystem II and photosystem I contain light-harvesting complexes with chlorophyll and carotenoids that absorb light energy and use it to energize electrons. Molecules in the thylakoid membrane use the energized electrons to pump hydrogen ions into the thylakoid space, decreasing the pH and turning it acidic. ATP synthase is a large protein complex that harnesses the concentration gradient of the hydrogen ions in the thylakoid space to generate ATP energy as the hydrogen ions flow back out into the stroma—much like a dam turbine.",
+      "score": 0.09756458282360754,
+      "features": {
+        "bm25": 14.138141460266574,
+        "tfidf_cosine": 0.16123524006286177,
+        "idf_coverage": 0.787352167950518,
+        "term_coverage": 0.6666666666666666,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 0.2222222222222222,
+        "inverse_log_length": 0.23699447183691388
+      },
+      "model_contributions": {
+        "bm25": -0.0590258360581506,
+        "tfidf_cosine": -0.05048978246610101,
+        "idf_coverage": 0.2578403673953305,
+        "term_coverage": 0.12160059191481075,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": -0.037139642258586375,
+        "inverse_log_length": -0.00010716946661449887
+      },
+      "terms": [
+        {
+          "term": "chlorophyll",
+          "term_frequency": 1,
+          "document_frequency": 19,
+          "idf": 6.980147494352356,
+          "bm25_contribution": 7.431169587073376
+        },
+        {
+          "term": "photosynthesis",
+          "term_frequency": 1,
+          "document_frequency": 38,
+          "idf": 6.299903718628318,
+          "bm25_contribution": 6.706971873193198
+        }
+      ],
+      "highlights": [
+        {
+          "start": 107,
+          "end": 121,
+          "term": "photosynthesis"
+        },
+        {
+          "start": 196,
+          "end": 207,
+          "term": "chlorophyll"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "e67888160920b6532d43ff25",
+        "title": "Chloroplast",
+        "source": "dev-v1.1.json",
+        "source_sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+        "article_ordinal": 39,
+        "paragraph_ordinal": 38,
+        "text_sha256": "c18e6777b3d188f94291919643434bea9a9a83c3ac8c6f9fb2541c6caa1ffe86",
+        "article_url": "https://en.wikipedia.org/wiki/Chloroplast",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    },
+    {
+      "rank": 8,
+      "id": "31ed42dbabfc6bd10c470eb4",
+      "title": "Chloroplast",
+      "text": "Cyanobacteria are considered the ancestors of chloroplasts. They are sometimes called blue-green algae even though they are prokaryotes. They are a diverse phylum of bacteria capable of carrying out photosynthesis, and are gram-negative, meaning that they have two cell membranes. Cyanobacteria also contain a peptidoglycan cell wall, which is thicker than in other gram-negative bacteria, and which is located between their two cell membranes. Like chloroplasts, they have thylakoids within. On the thylakoid membranes are photosynthetic pigments, including chlorophyll a. Phycobilins are also common cyanobacterial pigments, usually organized into hemispherical phycobilisomes attached to the outside of the thylakoid membranes (phycobilins are not shared with all chloroplasts though).",
+      "score": 0.08302876865928847,
+      "features": {
+        "bm25": 13.876715642095744,
+        "tfidf_cosine": 0.16933698990683033,
+        "idf_coverage": 0.787352167950518,
+        "term_coverage": 0.6666666666666666,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 0.06060606060606061,
+        "inverse_log_length": 0.23459420572161058
+      },
+      "model_contributions": {
+        "bm25": -0.06420364315711843,
+        "tfidf_cosine": -0.037511038053674214,
+        "idf_coverage": 0.2578403673953305,
+        "term_coverage": 0.12160059191481075,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": -0.05980913413242336,
+        "inverse_log_length": 0.00022557092944445556
+      },
+      "terms": [
+        {
+          "term": "chlorophyll",
+          "term_frequency": 1,
+          "document_frequency": 19,
+          "idf": 6.980147494352356,
+          "bm25_contribution": 7.29376117347626
+        },
+        {
+          "term": "photosynthesis",
+          "term_frequency": 1,
+          "document_frequency": 38,
+          "idf": 6.299903718628318,
+          "bm25_contribution": 6.5829544686194845
+        }
+      ],
+      "highlights": [
+        {
+          "start": 199,
+          "end": 213,
+          "term": "photosynthesis"
+        },
+        {
+          "start": 559,
+          "end": 570,
+          "term": "chlorophyll"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "31ed42dbabfc6bd10c470eb4",
+        "title": "Chloroplast",
+        "source": "dev-v1.1.json",
+        "source_sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+        "article_ordinal": 39,
+        "paragraph_ordinal": 3,
+        "text_sha256": "cf1792a55f5e1060b2aed3cba5873071649d4cecaeb9f977bbc704d87f2e11a5",
+        "article_url": "https://en.wikipedia.org/wiki/Chloroplast",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    },
+    {
+      "rank": 9,
+      "id": "72d49bafaf17ba6ab02cdcb2",
+      "title": "Botany",
+      "text": "The light energy captured by chlorophyll a is initially in the form of electrons (and later a proton gradient) that's used to make molecules of ATP and NADPH which temporarily store and transport energy. Their energy is used in the light-independent reactions of the Calvin cycle by the enzyme rubisco to produce molecules of the 3-carbon sugar glyceraldehyde 3-phosphate (G3P). Glyceraldehyde 3-phosphate is the first product of photosynthesis and the raw material from which glucose and almost all other organic molecules of biological origin are synthesized. Some of the glucose is converted to starch which is stored in the chloroplast. Starch is the characteristic energy store of most land plants and algae, while inulin, a polymer of fructose is used for the same purpose in the sunflower family Asteraceae. Some of the glucose is converted to sucrose (common table sugar) for export to the rest of the plant.",
+      "score": 0.02903750080070753,
+      "features": {
+        "bm25": 12.421994256076308,
+        "tfidf_cosine": 0.15358508201821244,
+        "idf_coverage": 0.787352167950518,
+        "term_coverage": 0.6666666666666666,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 0.04878048780487805,
+        "inverse_log_length": 0.2222316216158104
+      },
+      "model_contributions": {
+        "bm25": -0.09301589579633471,
+        "tfidf_cosine": -0.06274509124363523,
+        "idf_coverage": 0.2578403673953305,
+        "term_coverage": 0.12160059191481075,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": -0.06146787744026509,
+        "inverse_log_length": 0.0019393522078825288
+      },
+      "terms": [
+        {
+          "term": "chlorophyll",
+          "term_frequency": 1,
+          "document_frequency": 19,
+          "idf": 6.980147494352356,
+          "bm25_contribution": 6.529142899438349
+        },
+        {
+          "term": "photosynthesis",
+          "term_frequency": 1,
+          "document_frequency": 38,
+          "idf": 6.299903718628318,
+          "bm25_contribution": 5.8928513566379594
+        }
+      ],
+      "highlights": [
+        {
+          "start": 29,
+          "end": 40,
+          "term": "chlorophyll"
+        },
+        {
+          "start": 430,
+          "end": 444,
+          "term": "photosynthesis"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "72d49bafaf17ba6ab02cdcb2",
+        "title": "Botany",
+        "source": "train-v1.1.json",
+        "source_sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+        "article_ordinal": 222,
+        "paragraph_ordinal": 18,
+        "text_sha256": "a987255962326db80275c9964d3cb70d5f4ecfd8cba63df4e2061a29dd02e87e",
+        "article_url": "https://en.wikipedia.org/wiki/Botany",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    },
+    {
+      "rank": 10,
+      "id": "47c0181eeaccdf98398b995c",
+      "title": "Red",
+      "text": "During the summer growing season, phosphate is at a high level. It has a vital role in the breakdown of the sugars manufactured by chlorophyll. But in the fall, phosphate, along with the other chemicals and nutrients, moves out of the leaf into the stem of the plant. When this happens, the sugar-breakdown process changes, leading to the production of anthocyanin pigments. The brighter the light during this period, the greater the production of anthocyanins and the more brilliant the resulting color display. When the days of autumn are bright and cool, and the nights are chilly but not freezing, the brightest colorations usually develop.",
+      "score": -0.0874121508048511,
+      "features": {
+        "bm25": 12.084344263710388,
+        "tfidf_cosine": 0.14594902569819032,
+        "idf_coverage": 0.6264891775497737,
+        "term_coverage": 0.6666666666666666,
+        "title_coverage": 0,
+        "ordered_bigram_coverage": 0,
+        "compact_match_window": 0.4,
+        "inverse_log_length": 0.2473379469500514
+      },
+      "model_contributions": {
+        "bm25": -0.09970340103078816,
+        "tfidf_cosine": -0.07497780950884363,
+        "idf_coverage": 0.11452666406625404,
+        "term_coverage": 0.12160059191481075,
+        "title_coverage": -0.024535881481760335,
+        "ordered_bigram_coverage": -0.11057806475532089,
+        "compact_match_window": -0.012203201197365685,
+        "inverse_log_length": -0.0015410488118371894
+      },
+      "terms": [
+        {
+          "term": "chlorophyll",
+          "term_frequency": 1,
+          "document_frequency": 19,
+          "idf": 6.980147494352356,
+          "bm25_contribution": 7.9825820920670525
+        },
+        {
+          "term": "role",
+          "term_frequency": 1,
+          "document_frequency": 580,
+          "idf": 3.586672158784111,
+          "bm25_contribution": 4.101762171643337
+        }
+      ],
+      "highlights": [
+        {
+          "start": 79,
+          "end": 83,
+          "term": "role"
+        },
+        {
+          "start": 131,
+          "end": 142,
+          "term": "chlorophyll"
+        }
+      ],
+      "citation": {
+        "dataset": "SQuAD 1.1",
+        "id": "47c0181eeaccdf98398b995c",
+        "title": "Red",
+        "source": "train-v1.1.json",
+        "source_sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+        "article_ordinal": 369,
+        "paragraph_ordinal": 25,
+        "text_sha256": "135d521b04a3a1fe1d943a2434b00c798bc678b7b07ea9692c4f63aaffa1ff1a",
+        "article_url": "https://en.wikipedia.org/wiki/Red",
+        "license": "CC BY-SA 4.0",
+        "note": "Exact dataset snapshot; current Wikipedia page may differ."
+      }
+    }
+  ],
+  "retrieval_ms": 2.920700004324317,
+  "candidate_count": 40,
+  "candidate_limit": 40,
+  "known_terms": [
+    "chlorophyll",
+    "photosynthesis",
+    "role"
+  ],
+  "unknown_terms": [],
+  "fingerprint": "6fee61cefd3b51a56879b92fc801dbaed569ad08332bffbbcc9c1cfec79eb860",
+  "score_units": "Ranking values, not probabilities",
+  "offset_units": "Unicode code points in exact publisher paragraph text"
+}

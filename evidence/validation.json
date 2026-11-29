@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-11-29T21:01:26.689661+00:00",
+  "environment": "Windows local Python 3.13 / Node; research NumPy 2.3.5 and SciPy 1.16.3",
+  "checks": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "passed": true,
+      "tests": 39,
+      "seconds": 50.204
+    },
+    {
+      "command": "node --test",
+      "passed": true,
+      "tests": 12
+    },
+    {
+      "command": "python check_js.py",
+      "passed": true
+    },
+    {
+      "command": "python scripts/check_training.py",
+      "passed": true,
+      "maximum_finite_difference_error": 1.63e-10
+    },
+    {
+      "command": "python scripts/verify_independent.py",
+      "passed": true,
+      "evidence": "evidence/independent-reconciliation.json"
+    },
+    {
+      "command": "python scripts/reproduce.py",
+      "passed": true,
+      "evidence": "evidence/reproduction.json",
+      "maximum_model_component_delta": 0.0
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_study_http.py -v",
+      "passed": true,
+      "tests": 8,
+      "scope": "Fresh actual HTTP regressions after explicit UTF-8 artifact read change"
+    }
+  ],
+  "browser": "Parent CUA passed actual desktop/mobile source inspection, evaluation, dirty-input exports and legacy success/error workflows. Nine current viewport JPEGs; three actual downloads independently reconciled. See browser-review.json.",
+  "hosted_ci": "Authored core/research/actual Chromium jobs; execution pending publication.",
+  "independent_review": "evidence/independent-review.json",
+  "post_utf8_refresh": "Explicit UTF-8 reads changed source binding only. Full training, independent oracle and disposable reproduction reran; coefficients and all rankings match exactly. Node/syntax passed after final UI encoding and absent-candidate-label fixes.",
+  "live_report_matches_frozen_artifact": true,
+  "async_host_regressions": "Four Node VM tests execute actual UI handlers with deferred-response DOM/fetch doubles. They are host boundary tests, not browser automation; browser race test remains authored for CI.",
+  "browser_export_verification": "evidence/browser-export-verification.json",
+  "finalized_at": "2026-11-29T21:11:39.284207+00:00"
+}

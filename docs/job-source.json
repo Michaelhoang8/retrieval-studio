@@ -1,0 +1,21 @@
+{
+  "employer": "Thomson Reuters",
+  "title": "Lead Research Engineer, Search & Retrieval",
+  "requisition": "JREQ202959",
+  "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Lead-Research-Engineer--Search---Retrieval_JREQ202959-8",
+  "primary_indexed_variant": "https://thomsonreuters.wd5.myworkdayjobs.com/es/External_Career_Site/job/Lead-Research-Engineer--Search---Retrieval_JREQ202959-8",
+  "reviewed_on": "2026-11-29",
+  "location": "Canada, Toronto, Ontario; hybrid. Other US locations also listed.",
+  "seniority": "Lead; approximately 7+ years of production software/search experience. Technical stretch reference, not an eligibility claim.",
+  "date_evidence": "Primary indexed employer page lists application end date December 31, 2026. Relative posted-age text is not converted into an invented posting date.",
+  "availability": "Recent primary employer posting retained by web index. Direct English reader returned an access error, alternate-language open rendered no body, and the employer JSON endpoint returned HTTP 429. Current vacancy status is not confirmed. Employer describes proactive recruitment for current or future openings.",
+  "summary": "Build search ingestion, ranking and retrieval services; compare approaches with labeled offline evaluation, controls and ablations; diagnose ranking failures. Strong Python, search infrastructure and production ownership are requested.",
+  "project_mapping": {
+    "ingestion": "Digest-pinned real documents, source offsets and stable passage citations.",
+    "ranking": "Positional lexical candidate retrieval and a reproducibly trained reranker.",
+    "evaluation": "Article-disjoint supervision, frozen held-out queries, baselines, ablations and failure inspection.",
+    "diagnosis": "Candidate-stage misses versus reranking errors and per-feature score contributions."
+  },
+  "outside_scope": ["OpenSearch/Vespa deployment", "AWS", "distributed production operation", "online A/B testing", "generated answers or agents", "employer documents", "legal advice"],
+  "relationship": "Independent portfolio project; no employer affiliation, endorsement or contact."
+}

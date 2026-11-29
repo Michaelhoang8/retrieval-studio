@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#19191c" />
+    <title>Retrieval Studio</title>
+    <link rel="stylesheet" href="/web/fonts.css" />
+    <link rel="stylesheet" href="/web/studio.css" />
+    <script type="module" src="/web/studio.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <a class="wordmark" href="/">Retrieval<span>Studio</span></a>
+      <nav aria-label="Workspace">
+        <button id="search-tab" aria-pressed="true">Search</button>
+        <button id="evaluation-tab" aria-pressed="false">Evaluation</button>
+      </nav>
+      <span class="corpus-label" id="corpus-label">Validating corpus</span>
+      <a class="legacy-link" href="/legacy">Text sandbox</a>
+    </header>
+    <main>
+      <section class="query-line">
+        <form id="search-form">
+          <label for="query">Find a passage</label>
+          <div class="query-input">
+            <input
+              id="query"
+              maxlength="500"
+              required
+              autocomplete="off"
+              value="What is the role of chlorophyll in photosynthesis?"
+            />
+            <button id="search-submit" type="submit">
+              Search <span aria-hidden="true">⌕</span>
+            </button>
+          </div>
+        </form>
+        <div class="query-options">
+          <label for="algorithm">Ranking</label>
+          <select id="algorithm">
+            <option value="reranker">Learned reranker</option>
+            <option value="bm25">BM25</option>
+            <option value="tfidf">TF-IDF cosine</option>
+            <option value="without_position">Without position features</option>
+          </select>
+          <span id="search-status" role="status" aria-live="polite"
+            >Loading qualified index</span
+          >
+          <button id="search-export" disabled>Export results</button>
+        </div>
+      </section>
+      <section id="search-view" class="reading-desk">
+        <aside class="ranked-rail" aria-label="Ranked results">
+          <div class="rail-heading">
+            <h1>Passages</h1>
+            <span id="result-count">—</span>
+          </div>
+          <div id="results" role="list"></div>
+          <p class="scope-note">Ranking scores are not probabilities.</p>
+        </aside>
+        <article class="reader" aria-label="Selected passage">
+          <div class="reader-heading">
+            <span id="reader-position">Select a result</span
+            ><button id="copy-citation" disabled>Export citation</button>
+          </div>
+          <h2 id="reader-title">Wikipedia / SQuAD 1.1</h2>
+          <p class="reader-meta" id="reader-meta">
+            Exact source text. No generated answer.
+          </p>
+          <div id="reference-note" class="reference-note" hidden></div>
+          <div id="reader-text" class="reader-text"></div>
+          <div class="reader-actions">
+            <button id="context-toggle" disabled>Surrounding paragraphs</button
+            ><button id="explain-toggle" disabled>Why this result</button>
+          </div>
+          <section
+            id="context"
+            class="context"
+            hidden
+            aria-label="Source context"
+          ></section>
+          <section id="explanation" hidden aria-label="Ranking explanation">
+            <div class="explain-heading">
+              <h3>Score decomposition</h3>
+              <span id="score-total"></span>
+            </div>
+            <p id="score-note"></p>
+            <div id="contributions"></div>
+            <details>
+              <summary>Matched terms and source frequencies</summary>
+              <div id="term-table"></div>
+            </details>
+          </section>
+          <footer class="citation">
+            <a id="article-link" target="_blank" rel="noreferrer"
+              >Current Wikipedia article</a
+            ><span id="citation-detail"></span><code id="source-hash"></code>
+          </footer>
+        </article>
+      </section>
+      <section id="evaluation-view" hidden>
+        <div class="evaluation-heading">
+          <div>
+            <p class="eyebrow">Frozen query set</p>
+            <h1>Known-parent retrieval</h1>
+          </div>
+          <a
+            href="/api/study/export"
+            download="retrieval-studio-evaluation.json"
+            >Download evaluation</a
+          >
+        </div>
+        <p class="evaluation-scope" id="evaluation-scope"></p>
+        <div class="metrics-table" id="metrics-table"></div>
+        <p class="interval" id="interval"></p>
+        <div class="case-heading">
+          <label for="case-filter">Inspect questions</label
+          ><select id="case-filter">
+            <option value="all">All held-out questions</option>
+            <option value="candidate_miss">Candidate retrieval misses</option>
+            <option value="ranking_miss">Ranking misses</option>
+            <option value="improved">Improved versus BM25</option>
+            <option value="regressed">Regressed versus BM25</option>
+            <option value="ranked_first">
+              Known parent ranked first
+            </option></select
+          ><span id="case-count"></span>
+        </div>
+        <div id="case-list" class="case-list"></div>
+        <div class="pagination">
+          <button id="case-prev" disabled>Previous</button
+          ><span id="case-page"></span
+          ><button id="case-next" disabled>Next</button>
+        </div>
+        <details class="method">
+          <summary>Partition and model provenance</summary>
+          <div id="model-provenance"></div>
+        </details>
+      </section>
+    </main>
+    <footer class="page-footer">
+      <span>Source: SQuAD 1.1 · Rajpurkar et al. · CC BY-SA 4.0</span
+      ><span id="fingerprint"></span
+      ><a href="https://rajpurkar.github.io/SQuAD-explorer/"
+        >Dataset and attribution</a
+      >
+    </footer>
+    <p id="error" role="alert" hidden></p>
+  </body>
+</html>

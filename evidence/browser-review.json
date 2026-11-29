@@ -1,0 +1,81 @@
+{
+  "reviewed_on": "2026-11-29",
+  "method": "Actual parent CUA browser controls, viewport screenshots and native JSON downloads. No local Playwright execution.",
+  "desktop_requested_viewport": [
+    1280,
+    720
+  ],
+  "mobile_requested_viewport": [
+    390,
+    844
+  ],
+  "mobile_document_client_and_scroll_width": 375,
+  "local_fonts_loaded": [
+    "IBM Plex Sans",
+    "Newsreader"
+  ],
+  "console_errors_or_warnings": [],
+  "observations": {
+    "default_search": {
+      "query": "What is the role of chlorophyll in photosynthesis?",
+      "candidates": 40,
+      "returned_results": 10,
+      "observed_retrieval_ms": 2.9,
+      "top_title": "Chloroplast",
+      "characters": 612,
+      "score": 0.7374067873866483,
+      "text_sha256": "f1e408e2a397ac6df80e2747f91077cde0f7e3e409558fa1ab2426b316df0232"
+    },
+    "inspection": [
+      "Exact source paragraph reader",
+      "Signed feature contributions",
+      "Adjacent source paragraphs",
+      "Four-method held-out comparison and article-cluster interval",
+      "Candidate-miss query and known-parent inspection"
+    ],
+    "candidate_miss": {
+      "query": "When was Doctor Who viewing at its highest level?",
+      "question_id": "572821ceff5b5019007d9db2",
+      "known_parent_id": "a9728ac9b51747f1cabf3af8",
+      "displayed_article_number": 35,
+      "displayed_paragraph_number": 43,
+      "zero_based_source_ordinals": [
+        34,
+        42
+      ],
+      "source": "dev-v1.1.json",
+      "characters": 769,
+      "text_sha256": "8d1a2cfbd982f999ab0aeb8230c4991ab1bcf8f51dcc1909e7195269e442ae41"
+    },
+    "dirty_input": "Editing query immediately disabled result and citation exports.",
+    "legacy": {
+      "empty_collection": "Rejected with 2\u2013100 document requirement",
+      "loaded_sample_query": "database transaction rollback",
+      "documents": 5,
+      "vocabulary": 70,
+      "results": 3,
+      "displayed_ranks": [
+        {
+          "document": 1,
+          "score": 0.393
+        },
+        {
+          "document": 5,
+          "score": 0.301
+        },
+        {
+          "document": 3,
+          "score": 0.213
+        }
+      ]
+    }
+  },
+  "download_verification": "evidence/browser-export-verification.json",
+  "capture_chronology": "Main desktop/mobile captures use the final main interface. A subsequent legacy-only CSS correction darkened the error banner and increased primary-button contrast; legacy and legacy-error were captured after that fix. Main captures were unaffected. All nine are viewport captures, not full-page screenshot reconstruction.",
+  "limits": [
+    "Viewport sizing, not physical-device testing.",
+    "One observed retrieval duration is not a production latency benchmark.",
+    "Local asynchronous tests use host doubles; actual hosted Chromium network-delay/XSS/recording checks await CI.",
+    "No new local recording is claimed."
+  ]
+}

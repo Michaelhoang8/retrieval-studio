@@ -1,0 +1,24 @@
+[
+  {
+    "file": "corpus/source/train-v1.1.json.gz",
+    "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json",
+    "sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+    "bytes": 30288272,
+    "gzip_sha256": "a2a8d974a00c42e5db7b7b1f7a6aa16ea75b6f344f59dd94bad70ca205c0d9ab",
+    "gzip_bytes": 7965407,
+    "articles": 442,
+    "paragraphs": 18896,
+    "questions": 87599
+  },
+  {
+    "file": "corpus/source/dev-v1.1.json.gz",
+    "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json",
+    "sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+    "bytes": 4854279,
+    "gzip_sha256": "190edcf74d6288c39acddee74637bdaefbab1ea8b459330c7ed5e1db03525916",
+    "gzip_bytes": 1034481,
+    "articles": 48,
+    "paragraphs": 2067,
+    "questions": 10570
+  }
+]
