@@ -71,8 +71,6 @@ Retained local checks passed **39 Python tests**, **12 Node tests**, finite-diff
 
 ## Job grounding and provenance
 
-The rebuild maps to **Thomson Reuters, Lead Research Engineer — Search & Retrieval**, Toronto/hybrid: ingestion, ranking, offline evaluation, ablations and diagnosis. The recent primary indexed posting was reviewed November 29, 2026; direct access was limited, so current vacancy status is **unconfirmed**. This is a senior technical stretch reference, not an eligibility or affiliation claim. [Primary posting](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Lead-Research-Engineer--Search---Retrieval_JREQ202959-8) · [mapping/access limits](docs/job-source.json)
-
-[SQuAD 1.1](https://rajpurkar.github.io/SQuAD-explorer/) by Rajpurkar, Zhang, Lopyrev and Liang supplies real Wikipedia paragraphs and human questions/answers under CC BY-SA 4.0. Original snapshots are retained as lossless gzip files. Corpus, derived artifacts and source-text exports retain attribution/share-alike notices; original code is MIT. [Provenance/licenses](docs/PROVENANCE.md) · [Architecture/threat model](docs/ARCHITECTURE.md) · [Interview walkthrough](docs/INTERVIEW.md)
+[SQuAD 1.1](https://rajpurkar.github.io/SQuAD-explorer/) by Rajpurkar, Zhang, Lopyrev and Liang supplies real Wikipedia paragraphs and human questions/answers under CC BY-SA 4.0. Original snapshots are retained as lossless gzip files. Corpus, derived artifacts and source-text exports retain attribution/share-alike notices; original code is MIT. [Provenance/licenses](docs/PROVENANCE.md) · [Architecture/threat model](docs/ARCHITECTURE.md)
 
 This is a local research workbench, without production authentication, distributed updates, embeddings, generated answers, AWS/OpenSearch deployment or legal advice. Original repository history is preserved; commits are not backdated.

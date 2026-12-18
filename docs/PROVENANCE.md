@@ -13,8 +13,6 @@ Corpus, data-derived model/evaluation artifacts, source-text exports and capture
 
 Newsreader and IBM Plex Sans are bundled from the official Google Fonts repository. [Font records](../web/fonts/sources.json) include exact Git blob and SHA hashes; unmodified SIL Open Font License notices sit beside each font. No runtime font network request is needed.
 
-[job-source.json](job-source.json) records the primary employer reference and access/current-vacancy limits. There is no employer affiliation or employer data.
-
 Numerical evidence comes from actual execution. CUA screenshots come from the running app, with dimensions and byte hashes recorded after capture. Hosted Chromium recordings are CI artifacts, not local recordings. HTML/delay fixtures are test-only. [Evidence index](../evidence/README.md).
 
 The original standalone extraction from Portfolio Lab commit ce14f2cf297c6dfbd5895b9138626b7e69530ec0 remains in history. The old small-document workflow/tests survive at /legacy; its earlier README is [LEGACY.md](LEGACY.md). No history was backdated.
