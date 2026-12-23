@@ -69,7 +69,7 @@ Retained local checks passed **39 Python tests**, **12 Node tests**, finite-diff
 
 [All six hosted jobs passed](https://github.com/Michaelhoang8/retrieval-studio/actions/runs/46311057474) at source commit `6f3927d325817d045277a2b2332cc192128aa2d3`: Linux/Windows core checks, independent Linux reconciliation/reproduction, and actual Chromium downloads, untrusted-text fixtures, delayed-response races and responsive layouts. [Workflow evidence](evidence/ci/workflow.json) · [actual automated recording (MP4, 2.8 seconds)](evidence/ci/browser-run.mp4). The rapid CI recording includes documented controlled fixtures; the nine CUA screenshots above show the actual source workflow.
 
-## Job grounding and provenance
+## Provenance
 
 [SQuAD 1.1](https://rajpurkar.github.io/SQuAD-explorer/) by Rajpurkar, Zhang, Lopyrev and Liang supplies real Wikipedia paragraphs and human questions/answers under CC BY-SA 4.0. Original snapshots are retained as lossless gzip files. Corpus, derived artifacts and source-text exports retain attribution/share-alike notices; original code is MIT. [Provenance/licenses](docs/PROVENANCE.md) · [Architecture/threat model](docs/ARCHITECTURE.md)
 
