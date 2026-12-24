@@ -51,7 +51,7 @@ def main():
     write(
         ROOT / "evidence/screenshots.json",
         {
-            "method": "Actual parent CUA browser screenshots; emitted original JPEG bytes.",
+            "method": "Actual browser screenshots; emitted original JPEG bytes.",
             "observations": "evidence/browser-review.json",
             "captures": captures,
         },

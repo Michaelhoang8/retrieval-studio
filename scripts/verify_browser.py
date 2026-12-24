@@ -1,4 +1,4 @@
-"""Actual Chromium CI workflow. Local screenshots are captured separately through CUA."""
+"""Actual Chromium CI workflow. Local screenshots are captured separately in a local browser."""
 
 import asyncio
 import copy

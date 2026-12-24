@@ -123,9 +123,9 @@
     },
     {
       "path": "docs/RUNBOOK.md",
-      "bytes": 2423,
+      "bytes": 2429,
       "encoding": "text normalized to LF",
-      "sha256": "584aad175645b1fcd4e24544b3a077a83ece811d420718d99b427b595809f9b5"
+      "sha256": "2ebadda14291f36cfb41d55b66f7360fe71cef43b09d36512fb80b48f8da2d9a"
     },
     {
       "path": "docs/screenshots/candidate-miss.jpg",
@@ -195,9 +195,9 @@
     },
     {
       "path": "evidence/browser-export-verification.json",
-      "bytes": 1237,
+      "bytes": 1234,
       "encoding": "text normalized to LF",
-      "sha256": "72b64a5a014d22eec75f570397110b7f802a877252a5f2a26e84ee40beee1cf8"
+      "sha256": "dd884699f07fe7659e7f9f4af81a6aa5056cf6fbd8ea2eb3f9a75c9bfbaf4ba2"
     },
     {
       "path": "evidence/browser-results.json",
@@ -207,9 +207,9 @@
     },
     {
       "path": "evidence/browser-review.json",
-      "bytes": 2878,
+      "bytes": 2867,
       "encoding": "text normalized to LF",
-      "sha256": "6f357d12a385e65f9aca008d4f28cab568f88a9cd8e24045db075d6c8ad64481"
+      "sha256": "a95d59cfb51851e9be6489ac5d4b979371d7aafb43fef96195e9ddb1b4f8d6cd"
     },
     {
       "path": "evidence/ci/browser-run.mp4",
@@ -255,9 +255,9 @@
     },
     {
       "path": "evidence/README.md",
-      "bytes": 1585,
+      "bytes": 1589,
       "encoding": "text normalized to LF",
-      "sha256": "0371190681c60302cb6804c4a00a934d0538694654c628ba3c719571451bc22c"
+      "sha256": "5bd5d4cfe249fe73b3c1eccf26243fab6decc7a5796af158875babeab73803c1"
     },
     {
       "path": "evidence/reproduction.json",
@@ -267,15 +267,15 @@
     },
     {
       "path": "evidence/screenshots.json",
-      "bytes": 3207,
+      "bytes": 3196,
       "encoding": "text normalized to LF",
-      "sha256": "cfa78f21a62100a9c8dbca870df3e35d1b17cdeaa0d0e1b47ae3aed4492e634a"
+      "sha256": "dceb33c57e2abf25a336b5340347506855a6408d7188f47fe7d71eb5efee2c51"
     },
     {
       "path": "evidence/validation.json",
-      "bytes": 2811,
+      "bytes": 2815,
       "encoding": "text normalized to LF",
-      "sha256": "8a212d6389beacb38a80f3d1547b2854dc09e66ef82e8161c6eb277fa3d4bc04"
+      "sha256": "7d6d5bc0ab0dd3a21d232ec5f1673965aec72f10ce8643b56d741699e09eb922"
     },
     {
       "path": "examples/request.json",
@@ -435,9 +435,9 @@
     },
     {
       "path": "scripts/finalize_evidence.py",
-      "bytes": 3631,
+      "bytes": 3620,
       "encoding": "text normalized to LF",
-      "sha256": "45655edbd21346b5db81e7b6240c712a0619ff367c90b989f1368fbc3b8552e5"
+      "sha256": "c48ada28666867a2977042804cda5255e2df08c45b6d940cd099d9fc7a358df0"
     },
     {
       "path": "scripts/prepare_corpus.py",
@@ -459,15 +459,15 @@
     },
     {
       "path": "scripts/verify_browser.py",
-      "bytes": 10557,
+      "bytes": 10564,
       "encoding": "text normalized to LF",
-      "sha256": "63ca974357688a7706205c35634372acef4d682a0fbb1409ecac9148ab1d108a"
+      "sha256": "4b599dc05896a12617216f860421e635544e0837e279b7f591d2d4acf679d27e"
     },
     {
       "path": "scripts/verify_browser_exports.py",
-      "bytes": 6644,
+      "bytes": 6645,
       "encoding": "text normalized to LF",
-      "sha256": "fee8341d1f2c11fcf42dc95e9cfa10cb1c2a0f98726371806193c430e4e0ebdb"
+      "sha256": "f550dda37e1eaa40d57df26205d2669a3cd763d624b44e1b637d3238ed785470"
     },
     {
       "path": "scripts/verify_independent.py",

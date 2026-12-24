@@ -1,4 +1,4 @@
-"""Independently verify actual CUA downloads; no application-module imports."""
+"""Independently verify actual browser downloads; no application-module imports."""
 
 from collections import Counter
 from datetime import datetime, timezone
@@ -152,7 +152,7 @@ def main():
     report = {
         "checked_at": datetime.now(timezone.utc).isoformat(),
         "passed": True,
-        "method": "Independent full-corpus lexical scores and model multiplication; no application imports. Actual parent CUA downloads reconciled against original publisher bytes and retained evaluation.",
+        "method": "Independent full-corpus lexical scores and model multiplication; no application imports. Actual browser downloads reconciled against original publisher bytes and retained evaluation.",
         "query": downloaded["query"],
         "corpus_passages_scored": n,
         "candidate_count": len(candidates),

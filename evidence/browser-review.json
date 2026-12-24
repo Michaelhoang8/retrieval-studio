@@ -1,6 +1,6 @@
 {
   "reviewed_on": "2026-11-29",
-  "method": "Actual parent CUA browser controls, viewport screenshots and native JSON downloads. No local Playwright execution.",
+  "method": "Actual browser controls, viewport screenshots and native JSON downloads. No local Playwright execution.",
   "desktop_requested_viewport": [
     1280,
     720

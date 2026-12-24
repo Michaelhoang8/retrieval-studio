@@ -40,7 +40,7 @@
       "scope": "Fresh actual HTTP regressions after explicit UTF-8 artifact read change"
     }
   ],
-  "browser": "Parent CUA passed actual desktop/mobile source inspection, evaluation, dirty-input exports and legacy success/error workflows. Nine current viewport JPEGs; three actual downloads independently reconciled. See browser-review.json.",
+  "browser": "Browser review passed actual desktop/mobile source inspection, evaluation, dirty-input exports and legacy success/error workflows. Nine current viewport JPEGs; three actual downloads independently reconciled. See browser-review.json.",
   "hosted_ci": "All 6 jobs passed in run 46311057474 at source 6f3927d325817d045277a2b2332cc192128aa2d3; actual browser and independent Linux reproduction artifacts retained under evidence/ci.",
   "independent_review": "evidence/independent-review.json",
   "post_utf8_refresh": "Explicit UTF-8 reads changed source binding only. Full training, independent oracle and disposable reproduction reran; coefficients and all rankings match exactly. Node/syntax passed after final UI encoding and absent-candidate-label fixes.",

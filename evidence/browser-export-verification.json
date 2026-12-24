@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-11-29T21:09:48.107340+00:00",
   "passed": true,
-  "method": "Independent full-corpus lexical scores and model multiplication; no application imports. Actual parent CUA downloads reconciled against original publisher bytes and retained evaluation.",
+  "method": "Independent full-corpus lexical scores and model multiplication; no application imports. Actual browser downloads reconciled against original publisher bytes and retained evaluation.",
   "query": "What is the role of chlorophyll in photosynthesis?",
   "corpus_passages_scored": 20963,
   "candidate_count": 40,
