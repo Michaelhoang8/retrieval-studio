@@ -70,7 +70,7 @@ async def main():
                 )
                 == "light"
             )
-            checks.append("actual corpus search, dark scheme and local fonts")
+            checks.append("actual corpus search and local fonts")
             await page.screenshot(path=str(OUT / "search.png"))
             await page.locator("#explain-toggle").click()
             await expect(page.locator("#contributions .contribution")).to_have_count(8)
@@ -94,7 +94,7 @@ async def main():
             await expect(page.locator("#metrics-table tbody tr")).to_have_count(4)
             await page.screenshot(path=str(OUT / "evaluation.png"))
             async with page.expect_download() as download_event:
-                await page.get_by_text("Download evaluation", exact=True).click()
+                await page.get_by_text("Save (JSON)", exact=True).click()
             download = await download_event.value
             await download.save_as(str(OUT / "evaluation.json"))
             assert (
