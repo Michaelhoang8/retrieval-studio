@@ -2,8 +2,6 @@
 
 Rank document passages with TF-IDF or BM25 and inspect term-level score contributions.
 
-![Retrieval Studio preview](app.png)
-
 The search-first layout keeps document editing in a disclosure and presents ranked passages with numbered results and relative score bars. Bars are normalized to the highest returned score within the current query, not probabilities or cross-query comparisons. Results enter with a short stagger that respects reduced-motion preferences.
 
 ## Run
@@ -43,4 +41,3 @@ Designed as a local portfolio/demo application. The standard-library server is n
 
 ## Source provenance
 
-Extracted from [Portfolio Lab](https://github.com/Michaelhoang8/portfolio-lab) at commit `ce14f2cf297c6dfbd5895b9138626b7e69530ec0`. The original repository retains the genuine development history. This repository begins with the standalone extraction; history has not been backdated. Runtime databases and credentials were not copied.

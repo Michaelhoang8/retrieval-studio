@@ -1,47 +1,48 @@
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 }
 body[data-app="search"] {
-  --bg: #19191c;
-  --paper: #19191c;
-  --surface: #222228;
-  --field: #17171b;
-  --ink: #eeede7;
-  --muted: #aaa9a5;
-  --blue: #d2e887;
-  --line: #45454d;
-  color-scheme: dark;
-  font-family: "IBM Plex Sans", sans-serif;
+  --bg: #ffffff;
+  --paper: #ffffff;
+  --surface: #ffffff;
+  --field: #ffffff;
+  --ink: #1d1b22;
+  --muted: #5b5763;
+  --blue: #00858a;
+  --line: #d5d1c8;
+  color-scheme: light;
+  font-family: Bricolage, sans-serif;
 }
 body[data-app="search"] * {
-  font-family: "IBM Plex Sans", sans-serif !important;
+  font-family: Bricolage, sans-serif !important;
 }
 body[data-app="search"] #query,
 body[data-app="search"] .collection-editor textarea {
-  background: #202026;
+  background: #ffffff;
   color: var(--ink);
   border-color: var(--line);
 }
 body[data-app="search"] .result-card p {
-  color: #c6c5bb;
+  color: #3c3944;
 }
 body[data-app="search"] .tag {
-  background: #353b29;
-  color: #deefaa;
+  background: #ffe14d;
+  color: #1d1b22;
 }
 body[data-app="search"] .score-track {
-  background: #393b32;
+  background: #ebe8e0;
 }
 body[data-app="search"] .rank-number {
-  color: #b8c294;
+  color: #00858a;
 }
 body[data-app="search"] .primary {
-  color: #202515;
+  color: #ffffff;
   font-size: 14px;
 }
 body[data-app="search"] #notice.error {
-  background: #38262c;
-  color: #f4c4cd !important;
-  border-left-color: #da94a3;
+  background: #fdeae6;
+  color: #b3122a !important;
+  border-left-color: #b3122a;
   font-size: 14px;
 }
+body[data-app="search"] header { background: #ff7a66; }

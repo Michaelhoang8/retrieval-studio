@@ -147,8 +147,8 @@ class StudyHTTPTests(unittest.TestCase):
             "/legacy",
             "/web/studio.js",
             "/web/view.js",
-            "/web/fonts/Newsreader.ttf",
-            "/web/fonts/IBMPlexSans.ttf",
+            "/web/fonts/Alfa.woff2",
+            "/web/fonts/Bricolage.woff2",
         ]:
             status, headers, raw = self.call(path)
             self.assertEqual(status, 200, path)

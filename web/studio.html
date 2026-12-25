@@ -3,26 +3,26 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#19191c" />
-    <title>Retrieval Studio</title>
+    <meta name="theme-color" content="#ff7a66" />
+    <title>Find a passage</title>
     <link rel="stylesheet" href="/web/fonts.css" />
     <link rel="stylesheet" href="/web/studio.css" />
     <script type="module" src="/web/studio.js"></script>
   </head>
   <body>
     <header class="masthead">
-      <a class="wordmark" href="/">Retrieval<span>Studio</span></a>
+      <a class="wordmark" href="/">Find a passage</a>
       <nav aria-label="Workspace">
         <button id="search-tab" aria-pressed="true">Search</button>
-        <button id="evaluation-tab" aria-pressed="false">Evaluation</button>
+        <button id="evaluation-tab" aria-pressed="false">How good is it?</button>
       </nav>
-      <span class="corpus-label" id="corpus-label">Validating corpus</span>
-      <a class="legacy-link" href="/legacy">Text sandbox</a>
+      <span class="corpus-label" id="corpus-label">Loading</span>
+      <a class="legacy-link" href="/scissors/">Where to cut the book</a><a class="legacy-link" href="/legacy">Use your own text</a>
     </header>
     <main>
       <section class="query-line">
         <form id="search-form">
-          <label for="query">Find a passage</label>
+          <label for="query">Ask Wikipedia</label>
           <div class="query-input">
             <input
               id="query"
@@ -37,17 +37,17 @@
           </div>
         </form>
         <div class="query-options">
-          <label for="algorithm">Ranking</label>
+          <label for="algorithm">Sort by</label>
           <select id="algorithm">
-            <option value="reranker">Learned reranker</option>
-            <option value="bm25">BM25</option>
-            <option value="tfidf">TF-IDF cosine</option>
-            <option value="without_position">Without position features</option>
+            <option value="reranker">Trained on questions</option>
+            <option value="bm25">Rare words (BM25)</option>
+            <option value="tfidf">Rare words, simpler (TF-IDF)</option>
+            <option value="without_position">Trained, ignoring word order</option>
           </select>
           <span id="search-status" role="status" aria-live="polite"
-            >Loading qualified index</span
+            >Loading</span
           >
-          <button id="search-export" disabled>Export results</button>
+          <button id="search-export" disabled>Save results</button>
         </div>
       </section>
       <section id="search-view" class="reading-desk">
@@ -57,22 +57,22 @@
             <span id="result-count">—</span>
           </div>
           <div id="results" role="list"></div>
-          <p class="scope-note">Ranking scores are not probabilities.</p>
+          <p class="scope-note">A higher score means a better match. It isn’t a percentage.</p>
         </aside>
         <article class="reader" aria-label="Selected passage">
           <div class="reader-heading">
             <span id="reader-position">Select a result</span
-            ><button id="copy-citation" disabled>Export citation</button>
+            ><button id="copy-citation" disabled>Save citation</button>
           </div>
-          <h2 id="reader-title">Wikipedia / SQuAD 1.1</h2>
+          <h2 id="reader-title">Wikipedia</h2>
           <p class="reader-meta" id="reader-meta">
-            Exact source text. No generated answer.
+            The exact words. Nothing here is written by an AI.
           </p>
           <div id="reference-note" class="reference-note" hidden></div>
           <div id="reader-text" class="reader-text"></div>
           <div class="reader-actions">
-            <button id="context-toggle" disabled>Surrounding paragraphs</button
-            ><button id="explain-toggle" disabled>Why this result</button>
+            <button id="context-toggle" disabled>What’s around it</button
+            ><button id="explain-toggle" disabled>Why this one?</button>
           </div>
           <section
             id="context"
@@ -82,19 +82,19 @@
           ></section>
           <section id="explanation" hidden aria-label="Ranking explanation">
             <div class="explain-heading">
-              <h3>Score decomposition</h3>
+              <h3>What the score is made of</h3>
               <span id="score-total"></span>
             </div>
             <p id="score-note"></p>
             <div id="contributions"></div>
             <details>
-              <summary>Matched terms and source frequencies</summary>
+              <summary>Matching words, and how rare they are</summary>
               <div id="term-table"></div>
             </details>
           </section>
           <footer class="citation">
             <a id="article-link" target="_blank" rel="noreferrer"
-              >Current Wikipedia article</a
+              >The article today</a
             ><span id="citation-detail"></span><code id="source-hash"></code>
           </footer>
         </article>
@@ -102,28 +102,28 @@
       <section id="evaluation-view" hidden>
         <div class="evaluation-heading">
           <div>
-            <p class="eyebrow">Frozen query set</p>
-            <h1>Known-parent retrieval</h1>
+            
+            <h1>Does it find the right paragraph?</h1>
           </div>
           <a
             href="/api/study/export"
             download="retrieval-studio-evaluation.json"
-            >Download evaluation</a
+            >Save (JSON)</a
           >
         </div>
         <p class="evaluation-scope" id="evaluation-scope"></p>
         <div class="metrics-table" id="metrics-table"></div>
         <p class="interval" id="interval"></p>
         <div class="case-heading">
-          <label for="case-filter">Inspect questions</label
+          <label for="case-filter">Questions</label
           ><select id="case-filter">
-            <option value="all">All held-out questions</option>
-            <option value="candidate_miss">Candidate retrieval misses</option>
-            <option value="ranking_miss">Ranking misses</option>
-            <option value="improved">Improved versus BM25</option>
-            <option value="regressed">Regressed versus BM25</option>
+            <option value="all">All 960</option>
+            <option value="candidate_miss">Never found</option>
+            <option value="ranking_miss">Found, but too far down</option>
+            <option value="improved">Better than rare words alone</option>
+            <option value="regressed">Worse than rare words alone</option>
             <option value="ranked_first">
-              Known parent ranked first
+              Right first time
             </option></select
           ><span id="case-count"></span>
         </div>
@@ -134,16 +134,16 @@
           ><button id="case-next" disabled>Next</button>
         </div>
         <details class="method">
-          <summary>Partition and model provenance</summary>
+          <summary>How it was trained</summary>
           <div id="model-provenance"></div>
         </details>
       </section>
     </main>
     <footer class="page-footer">
-      <span>Source: SQuAD 1.1 · Rajpurkar et al. · CC BY-SA 4.0</span
+      <span>Text and questions: Wikipedia and SQuAD 1.1, Rajpurkar et al., CC BY-SA 4.0</span
       ><span id="fingerprint"></span
       ><a href="https://rajpurkar.github.io/SQuAD-explorer/"
-        >Dataset and attribution</a
+        >About the questions</a
       >
     </footer>
     <p id="error" role="alert" hidden></p>

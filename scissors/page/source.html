@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where to cut the book</title>
+<style>
+@font-face{font-family:Alfa;src:url(data:font/woff2;base64,@@Alfa@@)}
+@font-face{font-family:Bungee;src:url(data:font/woff2;base64,@@Bungee@@)}
+@font-face{font-family:Shrikhand;src:url(data:font/woff2;base64,@@Shrikhand@@)}
+@font-face{font-family:Limelight;src:url(data:font/woff2;base64,@@Limelight@@)}
+@font-face{font-family:Courier;font-weight:700;src:url(data:font/woff2;base64,@@Courier@@)}
+@font-face{font-family:Bricolage;font-weight:200 800;src:url(data:font/woff2;base64,@@Bricolage@@)}
+:root{--desk:#ff7a66;--dark:#1d1b22;--teal:#00858a;--mark:#ffe14d;--news:#eceae4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--desk);color:var(--dark);font:500 18px/1.5 Bricolage,sans-serif}
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+header{position:relative;padding:34px 0 20px;overflow:hidden}
+header svg{position:absolute;right:-30px;top:-16px;width:430px;transform:rotate(9deg)}
+h1{margin:0;display:flex;flex-wrap:wrap;gap:16px 30px;max-width:900px;font-weight:400}
+h1 span{display:inline-flex;align-items:center;gap:3px}
+h1 i{font-style:normal;font-size:clamp(34px,5.4vw,70px);line-height:1;padding:.12em .16em .1em;filter:drop-shadow(2px 4px 0 rgba(60,10,0,.28))}
+.lead{font-size:21px;max-width:58ch;margin:26px 0 0}
+h2{font-weight:800;font-size:clamp(28px,3.4vw,44px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}
+p{margin:0 0 14px;max-width:62ch}
+.table{display:grid;grid-template-columns:400px minmax(0,1fr);gap:38px;align-items:start;padding:20px 0 56px}
+.card{background:#fff;padding:22px 24px 24px;clip-path:polygon(0 1%,34% 0,71% 1.2%,100% 0,99.4% 45%,100% 99%,62% 100%,27% 98.8%,0 100%,.8% 52%)}
+.card label{display:block;font-weight:700;margin-top:20px}
+.card input{width:100%;accent-color:var(--teal);height:32px;display:block}
+.card small{font-weight:500;font-size:16px}
+.ask{font:700 23px/1.3 Courier,monospace;min-height:5.2em;margin:0}
+.turn{display:flex;gap:9px;margin-top:12px}
+button{font:700 17px/1.2 Bricolage,sans-serif;border:0;background:var(--dark);color:#fff;padding:12px 17px;cursor:pointer;clip-path:polygon(0 4%,100% 0,98.5% 100%,1.5% 96%)}
+:focus-visible{outline:4px solid var(--dark);outline-offset:3px}
+button:focus-visible{outline:4px solid var(--mark);outline-offset:-5px}
+.pile{position:relative;min-height:470px}
+.stamp{font:400 30px/1.1 Alfa,serif;border:6px solid;padding:9px 16px 7px;display:inline-block;transform:rotate(-2deg);background:#fff;margin:0 0 18px}
+.yes{color:var(--teal)}.no{color:#b3122a}
+.strips{max-height:620px;overflow:auto;padding:4px 14px 24px 4px}
+.strip{background:#fff;padding:15px 22px 14px;margin:0 0 -3px;font:400 17px/1.5 Bricolage,sans-serif;filter:none;position:relative}
+.strip:nth-child(3n){background:var(--news)}
+.strip mark{background:var(--mark);font-weight:700;padding:2px 3px}
+.strip em{font-style:normal;font-weight:700;color:#b3122a}
+.fold{color:#5b5763;font-weight:600}
+.grid{background:#fff;padding:56px 0}
+.score{border-collapse:separate;border-spacing:5px;width:100%;min-width:760px}
+.score th{font-weight:700;font-size:17px;text-align:left;padding:4px 8px}
+.score thead th{text-align:center;vertical-align:bottom}
+.score td{padding:0;text-align:center}
+.score td button{width:100%;clip-path:none;background:rgba(0,133,138,var(--a));color:var(--ink);font-size:19px;padding:11px 4px;font-variant-numeric:tabular-nums}
+.score td button.top{outline:5px solid #ff5a43;outline-offset:-1px;border-radius:44% 56% 52% 48%/58% 46% 54% 42%}
+.score td button[aria-pressed=true]{box-shadow:inset 0 0 0 4px var(--dark)}
+.scroll{overflow-x:auto;margin-top:18px;padding:6px 2px}
+.last{padding:54px 0}
+.last .wrap{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start}
+summary{font-weight:800;font-size:20px;cursor:pointer}
+ul{padding-left:20px;margin:10px 0}li{margin:9px 0}a{color:inherit}
+@media(max-width:900px){
+.wrap{padding:0 16px}
+.table,.last .wrap{grid-template-columns:minmax(0,1fr);gap:26px}
+header svg{display:none}
+h1{gap:10px 18px}.lead{font-size:19px;max-width:none}
+.ask{min-height:0}
+}
+</style>
+</head>
+<body>
+<header><svg viewBox="0 0 400 330" aria-hidden="true"><g fill="none" stroke="#1d1b22" stroke-width="7" stroke-linejoin="round"><path d="M196 166L8 62c-3 22 10 36 26 45l152 80z" fill="#f4f6f7"/><path d="M196 166L22 262c14 14 32 12 48 3l140-76z" fill="#cfd8dc"/><path d="M186 152c40 22 66 20 92-6 24-26 62-54 96-26 28 24 20 74-22 86-40 10-72-14-110-24-24-6-44 0-60 6z" fill="#00a3a8"/><path d="M190 184c40-20 66-14 88 14 20 28 46 66 86 48 32-16 36-66-2-88-32-16-70 2-110 6-26 4-44-4-62-10z" fill="#00858a"/><path d="M296 146c14-14 38-24 52-10 14 16 4 38-14 42-18 2-44-10-38-32z" fill="#ff7a66"/><path d="M294 196c10 16 28 38 48 32 20-10 20-36 2-46-18-8-46-4-50 14z" fill="#ff7a66"/><circle cx="200" cy="170" r="9" fill="#ffe14d"/></g></svg>
+<div class="wrap"><h1 id="title" aria-label="Where to cut the book"></h1>
+<p class="lead">An AI that answers from your documents can only read so much at once. So the documents get cut into pieces, a search picks a few, and the AI reads those. If the answer isn’t in them, it’s stuck. Where should you cut?</p></div></header>
+<div class="wrap table">
+<div class="card"><p class="ask" id="ask"></p><div class="turn"><button id="back" aria-label="Question before">◀</button><button id="next">Next question ▶</button></div>
+<label for="cut">Cut into: <span id="cutName"></span></label><input id="cut" type="range" min="0" max="7"><small id="cutNote"></small>
+<label for="read">Time to read: <span id="readName"></span></label><input id="read" type="range" min="0" max="4"></div>
+<div class="pile"><p class="stamp" id="stamp" role="status"></p><div class="strips" id="strips" tabindex="0" aria-label="Pieces handed over"></div></div>
+</div>
+<section class="grid"><div class="wrap">
+<h2>There’s no best size</h2>
+<p>How often the answer was in what got read, over <span id="n"></span> questions. The circled one wins its column. If there’s only time for 100 words, single sentences win. With more time, whole paragraphs do.</p>
+<div class="scroll"><table class="score" id="score"></table></div>
+</div></section>
+<section class="last"><div class="wrap">
+<div><h2>Too small, too big</h2>
+<p>“He enrolled there in 1880” is no use if “he” was named two sentences ago. That’s what goes wrong with small pieces.</p>
+<p>Big pieces keep everything together, but one of them eats all your reading time. They’re harder to find, too. In a 5,000-word piece, almost every word turns up somewhere.</p>
+<p>People often search by sentence and hand over the paragraph around it. Here that found <span id="trick"></span>, which is worse than cutting by paragraph in the first place.</p></div>
+<details open><summary>Good to know</summary><ul>
+<li>The library is <span id="lib"></span> paragraphs from <span id="arts"></span> Wikipedia articles. The questions were written by people, each about one paragraph.</li>
+<li>“Found” means the answer was in the words that got read, in the right place. It doesn’t mean an AI would then get it right.</li>
+<li>The search matches words. It doesn’t know that “car” and “automobile” are the same, so a smarter search would move these numbers.</li>
+<li>Reading stops at the word limit, even halfway through a piece.</li>
+<li>No two pieces overlap. Letting five-sentence pieces share three sentences with the next one helped <span id="lap"></span>, and hardly at all after that.</li>
+<li>Text and questions: Wikipedia and SQuAD 1.1 by Stanford, CC BY-SA 4.0.</li>
+</ul></details>
+</div></section>
+<script type="application/json" id="results">@@RESULTS@@</script>
+<script type="application/json" id="examples">@@EXAMPLES@@</script>
+<script type="module">
+@@CODE@@
+</script>
+</body>
+</html>

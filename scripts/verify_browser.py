@@ -62,13 +62,13 @@ async def main():
             await expect(page.locator("#reader-title")).to_have_text("Chloroplast")
             await page.evaluate("document.fonts.ready")
             assert await page.evaluate(
-                "document.fonts.check('16px \"IBM Plex Sans\"') && document.fonts.check('30px Newsreader')"
+                "document.fonts.check('16px Bricolage') && document.fonts.check('27px Alfa')"
             )
             assert (
                 await page.evaluate(
                     "getComputedStyle(document.documentElement).colorScheme"
                 )
-                == "dark"
+                == "light"
             )
             checks.append("actual corpus search, dark scheme and local fonts")
             await page.screenshot(path=str(OUT / "search.png"))
@@ -106,9 +106,9 @@ async def main():
             await expect(page.locator("#case-list .case").first).to_be_visible()
             await page.locator("#case-list .case").first.click()
             await expect(page.locator("#reference-note")).to_be_visible()
-            await page.get_by_text("Open known parent", exact=True).click()
+            await page.get_by_text("Show the right one", exact=True).click()
             await expect(page.locator("#reference-note strong")).to_have_text(
-                "Known parent passage"
+                "This is the right paragraph"
             )
             await page.locator("#algorithm").select_option("bm25")
             await expect(page.locator("#reference-note")).to_be_visible()
@@ -204,9 +204,15 @@ async def main():
                 await page.evaluate(
                     "getComputedStyle(document.documentElement).colorScheme"
                 )
-                == "dark"
+                == "light"
             )
-            checks.append("preserved legacy page dark theme")
+            checks.append("the first version still loads")
+            await page.goto(base + "/scissors/")
+            await expect(page.locator("#stamp")).to_have_text("Found after 37 words")
+            await page.locator("#cut").fill("7")
+            await expect(page.locator("#stamp")).to_have_text("Not in there")
+            await page.screenshot(path=str(OUT / "scissors.png"))
+            checks.append("cutting a whole article loses the answer")
             assert not errors, errors
             await context.close()
             await browser.close()

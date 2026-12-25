@@ -4,8 +4,8 @@ const $ = (id) => document.getElementById(id);
 const names = {
   bm25: "BM25",
   tfidf: "TF-IDF cosine",
-  reranker: "Learned reranker",
-  without_position: "Without position",
+  reranker: "Trained on questions",
+  without_position: "Trained, no word order",
 };
 let metadata,
   result,
@@ -76,7 +76,7 @@ function invalidate() {
   dirty = true;
   $("search-export").disabled = true;
   $("copy-citation").disabled = true;
-  $("search-status").textContent = "Query changed · search to update results";
+  $("search-status").textContent = "Press search to update";
   $("search-submit").disabled = false;
 }
 $("query").addEventListener("input", invalidate);
@@ -100,7 +100,7 @@ async function performSearch(caseId = null) {
   $("search-export").disabled = true;
   $("copy-citation").disabled = true;
   $("search-submit").disabled = true;
-  $("search-status").textContent = "Retrieving passages";
+  $("search-status").textContent = "Searching";
   $("error").hidden = true;
   view("search");
   try {
@@ -126,9 +126,9 @@ async function performSearch(caseId = null) {
     $("result-count").textContent =
       `${answer.results.length} of ${answer.candidate_count}`;
     $("search-status").textContent =
-      `${answer.candidate_count} candidates · ${answer.retrieval_ms.toFixed(1)} ms` +
+      `Best ${answer.candidate_count} in ${answer.retrieval_ms.toFixed(1)} ms` +
       (answer.unknown_terms.length
-        ? ` · ${answer.unknown_terms.length} unseen terms`
+        ? `, ${answer.unknown_terms.length} words it has never seen`
         : "");
     $("results").replaceChildren();
     for (const item of answer.results) {
@@ -149,14 +149,14 @@ async function performSearch(caseId = null) {
     }
     if (!answer.results.length) {
       $("results").append(
-        node("p", "No searchable overlap in this corpus.", "scope-note"),
+        node("p", "None of those words turn up.", "scope-note"),
       );
       selected = null;
       selectionRevision++;
       $("reader-position").textContent = "";
-      $("reader-title").textContent = "No matching passage";
+      $("reader-title").textContent = "Nothing found";
       $("reader-text").replaceChildren();
-      $("reader-meta").textContent = "No answer was generated.";
+      $("reader-meta").textContent = "Try other words.";
       $("context").hidden =
         $("explanation").hidden =
         $("reference-note").hidden =
@@ -174,7 +174,7 @@ async function performSearch(caseId = null) {
   } catch (error) {
     if (revision === searchRevision && error.name !== "AbortError") {
       problem(error);
-      $("search-status").textContent = "Search failed · retained prior view";
+      $("search-status").textContent = "That search failed. These are the last results.";
     }
   } finally {
     if (revision === searchRevision) $("search-submit").disabled = false;
@@ -193,11 +193,11 @@ function select(item) {
       ),
     );
   $("reader-position").textContent = item.rank
-    ? `Result ${item.rank} · ${names[result.algorithm]}`
-    : "Known reference passage";
+    ? `Number ${item.rank}, ${names[result.algorithm].toLowerCase()}`
+    : "The paragraph the question was written about";
   $("reader-title").textContent = item.title.replaceAll("_", " ");
   $("reader-meta").textContent =
-    `Paragraph ${item.citation.paragraph_ordinal + 1} · ${Array.from(item.text).length.toLocaleString()} characters · frozen dataset text`;
+    `Paragraph ${item.citation.paragraph_ordinal + 1} of the article`;
   $("reader-text").replaceChildren(
     ...pieces(item.text, item.highlights || []).map((part) =>
       node(part.marked ? "mark" : "span", part.text),
@@ -211,8 +211,8 @@ function select(item) {
   $("copy-citation").disabled = dirty;
   $("article-link").href = item.citation.article_url;
   $("citation-detail").textContent =
-    `SQuAD 1.1 / ${item.citation.source} / article ${item.citation.article_ordinal + 1} / paragraph ${item.citation.paragraph_ordinal + 1} · CC BY-SA 4.0`;
-  $("source-hash").textContent = `Text SHA-256 ${item.citation.text_sha256}`;
+    `SQuAD 1.1 / ${item.citation.source} / article ${item.citation.article_ordinal + 1} / paragraph ${item.citation.paragraph_ordinal + 1}, CC BY-SA 4.0`;
+  $("source-hash").textContent = `Fingerprint ${item.citation.text_sha256}`;
   showReference();
   if (item.features) explain(item);
 }
@@ -222,21 +222,21 @@ function showReference() {
   if (!reference) return;
   const same = selected.id === reference.case.expected_id;
   $("reference-note").append(
-    node("strong", same ? "Known parent passage" : "This result is unjudged"),
+    node("strong", same ? "This is the right paragraph" : "Not the one the question came from"),
     node(
       "span",
       same
-        ? "Publisher answer spans: " +
+        ? "The answer: " +
             [...new Set(reference.reference_answers.map((a) => a.text))].join(
               " / ",
             )
         : reference.case.metrics[result.algorithm].rank === null
-          ? "The known parent is absent from this method’s candidate list. Other relevant passages may exist."
-          : `The known parent ranks ${rankLabel(reference.case.metrics[result.algorithm].rank)} with this method. Other relevant passages may exist.`,
+          ? "The right one wasn’t found at all. This one might still help."
+          : `The right one came number ${rankLabel(reference.case.metrics[result.algorithm].rank)}. This one might still help.`,
     ),
   );
   if (!same) {
-    const button = node("button", "Open known parent");
+    const button = node("button", "Show the right one");
     const expected = reference.case.expected_id;
     button.onclick = async () => {
       const revision = ++selectionRevision;
@@ -261,12 +261,12 @@ function showReference() {
   }
 }
 function explain(item) {
-  $("score-total").textContent = `Score ${item.score.toFixed(5)}`;
+  $("score-total").textContent = `Score ${item.score.toFixed(3)}`;
   const learned = item.model_contributions;
   $("score-note").textContent = learned
-    ? "Standardized feature × fitted weight. Signed contributions sum to the ranking score; this is not a probability."
+    ? "Each line pushes the score up or down. Together they make the total."
     : result.algorithm === "bm25"
-      ? "Each matching term contributes to the BM25 sum."
+      ? "Each matching word adds to the score. Rare words add more."
       : "TF-IDF cosine is the normalized dot product. BM25 term details below are a separate comparison.";
   let values = learned
     ? Object.entries(learned)
@@ -343,7 +343,7 @@ $("context-toggle").onclick = async () => {
     }
     if (!$("context").childElementCount)
       $("context").append(
-        node("p", "No adjacent paragraph in this dataset article."),
+        node("p", "Nothing around it."),
       );
     $("context").hidden = false;
   } catch (error) {
@@ -383,7 +383,7 @@ function table(headers, rows) {
 function showEvaluation() {
   const report = metadata.report;
   $("evaluation-scope").textContent =
-    `${report.heldout_queries.toLocaleString()} held-out questions from ${report.heldout_articles} article titles. The publisher's parent paragraph is one known positive; other results are unjudged. These are retrieval measurements, not SQuAD answer scores.`;
+    `${report.heldout_queries.toLocaleString()} questions it never trained on, from ${report.heldout_articles} articles. Each was written about one paragraph. Only finding that one counts, even if another would do.`;
   const methods = ["tfidf", "bm25", "reranker", "without_position"];
   const rendered = table(
     [
@@ -393,7 +393,7 @@ function showEvaluation() {
       "Hit@10",
       "MRR@10",
       "nDCG@10",
-      "Candidate hit@40",
+      "In the best 40",
     ],
     methods.map((method) => {
       const m = report.metrics[method];
@@ -416,7 +416,7 @@ function showEvaluation() {
     (row) => row.method === "reranker",
   );
   $("interval").textContent =
-    `Reranker − BM25 MRR@10: ${signed(interval.estimate, 4)} · 95% article-cluster interval [${signed(interval.percentile95[0], 4)}, ${signed(interval.percentile95[1], 4)}]. Conditional on this fixed corpus and model.`;
+    `Training moves the right paragraph up: MRR@10 goes up by ${signed(interval.estimate, 4)}, and most likely by between ${signed(interval.percentile95[0], 4)} and ${signed(interval.percentile95[1], 4)}.`;
   const m = metadata.model;
   $("model-provenance").replaceChildren(
     node(
@@ -428,7 +428,7 @@ function showEvaluation() {
       `${m.training_pairs.toLocaleString()} pairwise examples. Train-only feature scaling; regularization chosen on tuning MRR@10. Default ${names[m.default]} was frozen before held-out evaluation.`,
     ),
     node("p", m.training_contract),
-    node("code", `Model/corpus fingerprint ${metadata.fingerprint}`),
+    node("code", `Fingerprint ${metadata.fingerprint}`),
   );
 }
 async function loadCases() {
@@ -461,7 +461,7 @@ async function loadCases() {
           change > 0 ? "improved" : change < 0 ? "regressed" : "",
         );
       original.title = "BM25 rank";
-      current.title = "Learned reranker rank";
+      current.title = "Trained on questions";
       button.append(
         text,
         original,
@@ -478,7 +478,7 @@ async function loadCases() {
     }
     $("case-page").textContent = caseTotal
       ? `${caseOffset + 1}–${Math.min(caseOffset + 30, caseTotal)} of ${caseTotal}`
-      : "No matching questions";
+      : "No questions like that";
     $("case-prev").disabled = caseOffset === 0;
     $("case-next").disabled = caseOffset + 30 >= caseTotal;
   } catch (error) {
@@ -503,9 +503,9 @@ request("/api/study")
   .then((data) => {
     metadata = data;
     $("corpus-label").textContent =
-      `${data.passages.toLocaleString()} passages · SQuAD 1.1`;
+      `${data.passages.toLocaleString()} paragraphs`;
     $("fingerprint").textContent =
-      `Corpus/model ${data.fingerprint.slice(0, 12)}`;
+      `Version ${data.fingerprint.slice(0, 12)}`;
     $("algorithm").value = data.default;
     showEvaluation();
     performSearch();

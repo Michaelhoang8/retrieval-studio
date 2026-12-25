@@ -16,6 +16,13 @@ from .json_input import decode, read_exact
 STATIC = Path(__file__).parent / "static"
 
 
+# The scissors page is one file with its fonts, data and code inside. It loads nothing.
+ONE_FILE = (
+    "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; "
+    "font-src data:; frame-ancestors 'none'; base-uri 'none'"
+)
+
+
 def record_id(value):
     # SQLite row IDs are signed 64-bit integers; reject impossible IDs before binding.
     digits = value.lstrip("0")
@@ -104,7 +111,9 @@ def handler_for(database, api_key=None, study=None):
                     )
                 self.send_header(
                     "Content-Security-Policy",
-                    "default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'",
+                    ONE_FILE
+                    if self.path == "/scissors/"
+                    else "default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'",
                 )
                 self.end_headers()
                 if self.command != "HEAD":
@@ -147,13 +156,17 @@ def handler_for(database, api_key=None, study=None):
                 "/web/fonts.css": ("fonts.css", "text/css; charset=utf-8"),
                 "/web/legacy.css": ("legacy.css", "text/css; charset=utf-8"),
             }
-            for name in ("Newsreader.ttf", "IBMPlexSans.ttf"):
-                new_assets["/web/fonts/" + name] = ("fonts/" + name, "font/ttf")
+            for name in ("Alfa.woff2", "Bricolage.woff2"):
+                new_assets["/web/fonts/" + name] = ("fonts/" + name, "font/woff2")
             if path in new_assets:
                 name, mime = new_assets[path]
                 self.reply(
                     200, (STATIC.parent.parent / "web" / name).read_bytes(), mime
                 )
+                return
+            if path == "/scissors/":
+                page = STATIC.parent.parent / "scissors/index.html"
+                self.reply(200, page.read_bytes(), "text/html; charset=utf-8")
                 return
             if path == "/legacy":
                 self.reply(

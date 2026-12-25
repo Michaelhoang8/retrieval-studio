@@ -1,6 +1,8 @@
 * text=auto eol=lf
 *.gz binary
-*.ttf binary
+*.woff2 binary
+*.webp binary
+scissors/page/*-OFL.txt -text -whitespace
 *.jpg binary
 *.png binary
 corpus/CC-BY-SA-4.0.txt -text -whitespace

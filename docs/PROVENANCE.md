@@ -11,8 +11,8 @@ Lossless gzip wrappers with mtime=0 retain exact original bytes under corpus/sou
 
 Corpus, data-derived model/evaluation artifacts, source-text exports and captures containing publisher text are shared under **CC BY-SA 4.0**, with these attribution/modification notices. This is a conservative grant for project adaptations, not ownership of original data. Original program code is MIT under [LICENSE](../LICENSE). The complete [CC license](../corpus/CC-BY-SA-4.0.txt) and [publisher-blob record](../corpus/source/license.json) are retained.
 
-Newsreader and IBM Plex Sans are bundled from the official Google Fonts repository. [Font records](../web/fonts/sources.json) include exact Git blob and SHA hashes; unmodified SIL Open Font License notices sit beside each font. No runtime font network request is needed.
+The fonts are Alfa Slab One, Bricolage Grotesque, Bungee, Courier Prime, Limelight and Shrikhand. Their SIL Open Font Licences sit beside them in `web/fonts/` and `scissors/page/`. Nothing is fetched from a font service.
 
-Numerical evidence comes from actual execution. Browser screenshots come from the running app, with dimensions and byte hashes recorded after capture. Hosted Chromium recordings are CI artifacts, not local recordings. HTML/delay fixtures are test-only. [Evidence index](../evidence/README.md).
+`scissors/results.json` and `scissors/examples.json` are worked out from the same passages and questions by `python -m scissors.measure`. The passages they contain stay under CC BY-SA 4.0.
 
-The original standalone extraction from Portfolio Lab commit ce14f2cf297c6dfbd5895b9138626b7e69530ec0 remains in history. The old small-document workflow/tests survive at /legacy; its earlier README is [LEGACY.md](LEGACY.md). No history was backdated.
+The old small-document workflow/tests survive at /legacy; its earlier README is [LEGACY.md](LEGACY.md).

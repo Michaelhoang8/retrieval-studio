@@ -19,7 +19,7 @@ class StandaloneTests(unittest.TestCase):
    base=f'http://127.0.0.1:{server.server_port}'
    try:
     with urlopen(base) as response:html=response.read().decode()
-    self.assertIn('<title>'+'Retrieval Studio'+'</title>',html)
+    self.assertIn('<title>Find a passage</title>',html)
     self.assertNotIn('data-mode=',html)
     self.assertNotIn('data-page=',html)
     for asset in re.findall(r'(?:src|href)="(/[^" ]+\.(?:js|css|json))"',html):

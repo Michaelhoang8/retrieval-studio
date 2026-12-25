@@ -1,76 +1,63 @@
-# Retrieval Studio
+# Where to cut the book
 
-Search **20,963 real Wikipedia passages**, inspect why a passage ranked, and trace it to an exact SQuAD source paragraph. Compare BM25, TF-IDF, a trained lexical reranker and a positional-feature ablation on **960 held-out questions**.
+An AI that answers from your documents can only read so much at once. So the documents get cut into pieces, a search picks a few, and the AI reads those. Cut them badly and the answer never gets read.
 
-![Actual search and source reader](docs/screenshots/search.jpg)
+![A question about Tesla, with strips of paper showing what gets read as the cuts get bigger](docs/images/scissors.webp)
 
-The dark reading workspace uses local Newsreader and IBM Plex Sans fonts. It retrieves passages; it does not generate answers.
+**Try it:** download [`scissors/index.html`](scissors/index.html) and open it. It’s one file and works offline.
 
-## Run
+Pick a question, choose how big the pieces are and how much time there is to read, and see whether the answer makes it in. Behind it are 960 real questions, asked of 490 Wikipedia articles cut eight different ways.
+
+| | 100 words to read | 400 words | 1,600 words |
+| --- | --- | --- | --- |
+| Cut by sentence | **73%** | 82% | 88% |
+| Cut by paragraph | 64% | **84%** | **93%** |
+| Whole articles | 2% | 9% | 29% |
+
+There’s no best size. Small pieces win when there’s little time to read, and paragraphs win when there’s more.
+
+## Find a passage
+
+The other half is the search itself, over 20,963 Wikipedia paragraphs. Ask something and it finds the paragraph, shows why it picked that one, and gives you the source.
+
+![A search for chlorophyll finds the Chloroplast article, with the matching words highlighted](docs/images/search.webp)
+
+You only need Python 3.11:
 
 ```sh
 python run.py --port 8906
 ```
 
-Open **http://127.0.0.1:8906/**. Python 3.11+ is sufficient: no runtime packages, accounts, keys or external requests. Startup validates publisher bytes and recomputes all retained rankings before listening; allow roughly 15 seconds on a development machine. The original editable-document search lab remains at **/legacy**.
+Give it about 15 seconds to check its library, then open http://127.0.0.1:8906.
 
-1. Search, select a passage, and open **Why this result** for signed score contributions.
-2. Open **Surrounding paragraphs** or export the exact citation, source text and digest.
-3. In **Evaluation**, compare four methods, filter misses/regressions, and open a question. **Open known parent** reveals publisher reference text and answer spans used only for inspection.
-4. Switch ranking methods to compare the same query. Editing the query invalidates prior exports until another search completes.
+- **It learned from 20,294 pairs of right and wrong paragraphs.** On questions it never saw, it puts the right one first 75% of the time. Counting rare words alone gets 71%.
+- **It shows its reasons.** Every score breaks down into what pushed it up or down.
+- **It admits what it missed.** You can browse the questions it got wrong, including 43 where the right paragraph was never found.
+- **Nothing is written by an AI.** You get the exact words from the article, and a citation you can save.
 
-![Actual ranking decomposition](docs/screenshots/explanation.jpg)
+You can also [search your own text](docs/LEGACY.md) at `/legacy`.
 
-![Actual held-out evaluation](docs/screenshots/evaluation.jpg)
+<details>
+<summary><b>Good to know</b></summary>
 
-More running-app views: [context](docs/screenshots/context.jpg), [candidate-stage miss](docs/screenshots/candidate-miss.jpg), [mobile](docs/screenshots/mobile.jpg), [mobile reader](docs/screenshots/mobile-reader.jpg), [original text sandbox](docs/screenshots/legacy.jpg), [legacy validation error](docs/screenshots/legacy-error.jpg). [Capture and verification evidence](evidence/README.md).
+- “Found” means the answer was in the words that got read. It doesn’t mean an AI would then get it right.
+- The search matches words, not meaning. It doesn’t know a car is an automobile.
+- Each question was written about one paragraph, and only that one counts as right. Another might do just as well.
+- Your question stays on your computer. Nothing is sent anywhere.
+- More: [how it’s built](docs/ARCHITECTURE.md), [how it was trained and scored](docs/METHOD.md), [how to run it](docs/RUNBOOK.md), [where the text comes from](docs/PROVENANCE.md).
 
-## Measured result
+</details>
 
-Each question has one known parent passage. Other results are **unjudged**, not necessarily irrelevant. These are adapted retrieval measurements, **not** official SQuAD answer EM/F1, exhaustive relevance precision/recall, or a live user experiment.
-
-| Method | Hit@1 | Hit@10 | MRR@10 | nDCG@10 | Candidate hit@40 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| TF-IDF cosine | 61.9% | 88.5% | 0.7099 | 0.7525 | 94.7% |
-| BM25 | 70.7% | 91.8% | 0.7815 | 0.8146 | 95.5% |
-| Learned reranker | **74.9%** | **92.3%** | **0.8108** | **0.8381** | 95.5% |
-| Without position features | 73.6% | 92.2% | 0.8026 | 0.8317 | 95.5% |
-
-Reranker minus BM25 MRR@10 is **+0.02931**, with a 95% article-cluster bootstrap interval **[+0.01666, +0.04328]**. This interval is conditional on the fixed corpus, trained model and selected questions; it excludes training and population uncertainty. **43 of 960** known parents never enter the BM25 candidate pool, so reranking cannot recover them.
-
-The model uses eight lexical features, train-only normalization, **20,294 training pairs**, and regularization selected on tuning MRR@10. No neural model, answer text/offset, question ID or title identity enters ranking features. Title-token overlap is a lexical feature. [Method contract](docs/METHOD.md) · [full results](artifacts/evaluation.json)
-
-## Engineering
-
-| Area | Implemented behavior |
-| --- | --- |
-| Ingestion | Pinned official source bytes, exact text/offset preservation, answer-span validation, stable paragraph IDs and citations |
-| Split control | 339 training / 103 tuning / 48 held-out titles; deterministic query selection; cross-partition duplicate question/context exclusion |
-| Search and learning | Positional inverted index, two lexical baselines, pairwise logistic objective, analytic gradient, tuning selection and positional ablation |
-| Verification | Startup recomputes retained rankings; artifact mutation regressions; independent sparse-matrix oracle reconstructs candidates, training pairs, scales, objectives and intervals |
-| Browser boundaries | Literal source rendering, Unicode code-point highlights, stale-request fencing, missing-source handling and invalidated exports |
-
-## Verify and reproduce
+## Checking it
 
 ```sh
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests
 node --test
-python check_js.py
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
-pip install -r requirements-study.txt
-python scripts/check_training.py
+python -m pip install -r requirements-study.txt
+python -m unittest scissors.test_cut
 python scripts/verify_independent.py
-python scripts/reproduce.py
 ```
 
-Retained local checks passed **39 Python tests**, **12 Node tests**, finite-difference gradient checks, and all **960 × 4** independent rankings. The oracle imports no application module and reconstructs exact query selection and all training pairs. Reproduction runs in a disposable copy without replacing retained artifacts. [Runbook](docs/RUNBOOK.md)
+The search is written twice and both have to give the same ranking, once quickly and once by adding up every score the slow way. The training and all 960 rankings are also worked out again by a separate program.
 
-[All six hosted jobs passed](https://github.com/Michaelhoang8/retrieval-studio/actions/runs/46311057474) at source commit `6f3927d325817d045277a2b2332cc192128aa2d3`: Linux/Windows core checks, independent Linux reconciliation/reproduction, and actual Chromium downloads, untrusted-text fixtures, delayed-response races and responsive layouts. [Workflow evidence](evidence/ci/workflow.json) · [actual automated recording (MP4, 2.8 seconds)](evidence/ci/browser-run.mp4). The rapid CI recording includes documented controlled fixtures; the nine browser screenshots above show the actual source workflow.
-
-## Provenance
-
-[SQuAD 1.1](https://rajpurkar.github.io/SQuAD-explorer/) by Rajpurkar, Zhang, Lopyrev and Liang supplies real Wikipedia paragraphs and human questions/answers under CC BY-SA 4.0. Original snapshots are retained as lossless gzip files. Corpus, derived artifacts and source-text exports retain attribution/share-alike notices; original code is MIT. [Provenance/licenses](docs/PROVENANCE.md) · [Architecture/threat model](docs/ARCHITECTURE.md)
-
-This is a local research workbench, without production authentication, distributed updates, embeddings, generated answers, AWS/OpenSearch deployment or legal advice. Original repository history is preserved; commits are not backdated.
+Code: [MIT](LICENSE). Text and questions: Wikipedia and [SQuAD 1.1](https://rajpurkar.github.io/SQuAD-explorer/), by Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev and Percy Liang, under CC BY-SA 4.0. Fonts are under the SIL Open Font License. [Details](docs/PROVENANCE.md).

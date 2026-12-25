@@ -40,6 +40,7 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install -r requirements-study.txt
+      - run: python -m unittest scissors.test_cut -v
       - run: python scripts/check_training.py
       - run: python scripts/verify_independent.py
       - run: python scripts/reproduce.py
