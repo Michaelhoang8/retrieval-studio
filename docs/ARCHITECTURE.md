@@ -27,4 +27,4 @@ Search revision/AbortController suppress stale searches. Selection revisions fen
 
 ## Legacy
 
-portfolio/ml_apps.py retains the original editable-document TF-IDF/BM25 API and tests. /legacy uses its original logic with dark surfaces and bundled fonts. It is a separate small-input sandbox, not the full research index.
+classic/ml_apps.py retains the original editable-document TF-IDF/BM25 API and tests. /legacy uses its original logic with dark surfaces and bundled fonts. It is a separate small-input sandbox, not the full research index.

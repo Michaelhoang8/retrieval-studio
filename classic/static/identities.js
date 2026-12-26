@@ -129,7 +129,7 @@ window.analysisBusy = function (busy, success = false) {
     if(cancelButton){cancelButton.hidden=false;cancelButton.disabled=false;}
     const timeout=setTimeout(()=>{request.timedOut=true;request.controller.abort();},60000);
     try{
-      const response=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json','X-Portfolio-Client':'browser'},body:JSON.stringify(body),signal:request.controller.signal});
+      const response=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json','X-Classic-Client':'browser'},body:JSON.stringify(body),signal:request.controller.signal});
       let data;try{data=await response.json();}catch(error){if(error.name==='AbortError')throw error;throw Error('The server returned an unreadable response. Check the server and try again.');}
       if(!data||typeof data!=='object'||Array.isArray(data))throw Error('The server returned an unreadable response. Check the server and try again.');
       if(!response.ok)throw Error(typeof data.error==='string'&&data.error?data.error:`Analysis failed (HTTP ${response.status}).`);

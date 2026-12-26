@@ -114,7 +114,7 @@ async function performSearch(caseId = null) {
       signal,
       headers: {
         "Content-Type": "application/json",
-        "X-Portfolio-Client": "browser",
+        "X-Classic-Client": "browser",
       },
       body: JSON.stringify({ query, algorithm, top_k: 10 }),
     });

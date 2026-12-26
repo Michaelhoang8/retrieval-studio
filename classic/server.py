@@ -36,7 +36,7 @@ def record_id(value):
 
 
 def handler_for(database, api_key=None, study=None):
-    api_key = os.environ.get("PORTFOLIO_API_KEY", "") if api_key is None else api_key
+    api_key = os.environ.get("CLASSIC_API_KEY", "") if api_key is None else api_key
 
     class Handler(BaseHTTPRequestHandler):
         body_timeout = 15
@@ -232,11 +232,11 @@ def handler_for(database, api_key=None, study=None):
                 return
             # Custom header + JSON prevent browser cross-origin form submissions.
             if (
-                self.headers.get("X-Portfolio-Client") != "browser"
+                self.headers.get("X-Classic-Client") != "browser"
                 or self.headers.get_content_type() != "application/json"
             ):
                 self.reply(
-                    403, {"error": "JSON requests require X-Portfolio-Client: browser"}
+                    403, {"error": "JSON requests require X-Classic-Client: browser"}
                 )
                 return
             db = connect(database)

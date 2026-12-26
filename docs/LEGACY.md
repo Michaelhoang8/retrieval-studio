@@ -19,11 +19,11 @@ The local adapter creates an empty `data/retrieval-studio.db`; this analysis app
 
 ## API example
 
-`examples/request.json` contains a fictional request body and its endpoint. Browser analysis requests use `Content-Type: application/json` and `X-Portfolio-Client: browser`; Notes requests use `X-API-Key`. All routes are local to this app.
+`examples/request.json` contains a fictional request body and its endpoint. Browser analysis requests use `Content-Type: application/json` and `X-Classic-Client: browser`; Notes requests use `X-API-Key`. All routes are local to this app.
 
 ## Architecture
 
-The browser uses plain JavaScript and CSS, a loopback Python HTTP server validates requests, and domain functions produce the reports or transactional writes. `portfolio/` is the retained internal Python package name; this repository serves only **Retrieval Studio**. Its database contains only this app's tables. Shared validation, CSV helpers, and visual utilities have local copies, so changes can be released independently.
+The browser uses plain JavaScript and CSS, a loopback Python HTTP server validates requests, and domain functions produce the reports or transactional writes. `classic/` is the retained internal Python package name; this repository serves only **Retrieval Studio**. Its database contains only this app's tables. Shared validation, CSV helpers, and visual utilities have local copies, so changes can be released independently.
 
 ## Verify
 
@@ -37,7 +37,7 @@ Node.js 22+ is used for frontend checks only. GitHub Actions tests Linux on Pyth
 
 ## Scope
 
-Designed as a local portfolio/demo application. The standard-library server is not a production internet deployment. There is no multi-user authentication or tenant isolation.
+Designed as a local demo. The standard-library server is not a production internet deployment. There is no multi-user authentication or tenant isolation.
 
 ## Source provenance
 

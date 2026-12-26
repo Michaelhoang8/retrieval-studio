@@ -39,7 +39,7 @@
     let timedOut=false;
     const timeout=setTimeout(()=>{timedOut=true;controller.abort();},30000);
     try {
-      const response=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json','X-Portfolio-Client':'browser'},body:JSON.stringify(body),signal:controller.signal});
+      const response=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json','X-Classic-Client':'browser'},body:JSON.stringify(body),signal:controller.signal});
       let data;
       try {data=await response.json();}
       catch(error) {if(error.name==='AbortError')throw error;throw Error('The server returned an unreadable response. Try again after checking the server.');}

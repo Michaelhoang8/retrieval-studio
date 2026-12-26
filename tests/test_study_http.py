@@ -6,8 +6,8 @@ from http.client import HTTPConnection
 from http.server import ThreadingHTTPServer
 from pathlib import Path
 
-from portfolio.db import initialize
-from portfolio.server import handler_for
+from classic.db import initialize
+from classic.server import handler_for
 from study.service import Study
 
 
@@ -34,7 +34,7 @@ class StudyHTTPTests(unittest.TestCase):
     def call(self, path, value=None, method=None, headers=None):
         connection = HTTPConnection(*self.server.server_address, timeout=20)
         data = json.dumps(value).encode() if value is not None else None
-        defaults = {"Content-Type": "application/json", "X-Portfolio-Client": "browser"}
+        defaults = {"Content-Type": "application/json", "X-Classic-Client": "browser"}
         if headers is not None:
             defaults = headers
         connection.request(

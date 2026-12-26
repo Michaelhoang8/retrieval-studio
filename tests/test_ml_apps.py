@@ -2,8 +2,8 @@ import json
 import math
 import statistics
 import unittest
-from portfolio import ml_apps as m
-from portfolio.validation import ValidationError
+from classic import ml_apps as m
+from classic.validation import ValidationError
 
 def training_csv():
     return 'signal,constant,label\n' + '\n'.join((f'{i},7,{int(i > 0)}' for i in range(-20, 21) if i))

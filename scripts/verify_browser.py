@@ -128,7 +128,7 @@ async def main():
             original = await context.request.post(
                 base + "/api/study/search",
                 data={"query": "chlorophyll photosynthesis", "algorithm": "reranker"},
-                headers={"X-Portfolio-Client": "browser"},
+                headers={"X-Classic-Client": "browser"},
             )
             fixture = await original.json()
             unsafe = copy.deepcopy(fixture)
